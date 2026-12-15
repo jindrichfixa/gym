@@ -1,0 +1,29 @@
+# The plan: structure and reasons
+
+The weekly template is `data/plan.csv`. Current weights and the step that earns the next one are in `data/exercises.csv`. Standing rules are `data/rules.csv`.
+
+## Notes on the template
+
+- Every strength session starts with 5 minutes easy: bike under 100 W or a flat walk, finishing below 125 bpm.
+- He is away camping on 12–14 Dec and 19–26 Dec.
+- Extras if fresh and there is time: dead bug 2×10.
+- Before the two-week Wednesday swap, the template had the full-body session on Wednesday and the second cardio day on Thursday. Decide after the break which version continues.
+
+## Why it is built this way
+
+- **Glutes and hamstrings:** about 15–20 hard sets a week across Monday, Thursday and Friday. More weekly sets give more growth (Schoenfeld et al., *J Sports Sci* 2017).
+- **Squat stays:** hip thrusts and back squats grew the glutes about equally over 9 weeks (Plotkin et al., *Front Physiol* 2023).
+- **Stretched position:** training a muscle while lengthened grows it more (Maeo et al., *MSSE* 2021). Sala has no seated leg curl, so the RDL and deep split squat cover this.
+- **Upper body:** held, not built. The physique goal comes first, and progressing pulldowns, rows, presses and carries adds width at the lats, shoulders and traps. A small, fixed dose keeps the strength he has (Bickel et al., *MSSE* 2011) and keeps posture and grip. The cost: grip and upper-body strength are longevity markers (Leong et al., *Lancet* 2015), and they stay where they are instead of improving. He set that order on 6 Dec 2026.
+- **Hip width:** the muscle on the outside of the hip is loaded most directly by abduction (Distefano et al., *JOSPT* 2009). It gets 6 sets a week, up from 2. The gain is modest: bone sets most of the width.
+- **Waist:** Pallof press, dead bug and carries only. No weighted sit-ups or side bends.
+- **Cardio:** two interval days, Tuesday and Friday, since 11 Dec 2026. Intervals raise VO2max more than steady work (Helgerud et al., *MSSE* 2007; Milanović et al., *Sports Med* 2015), and at about one hour of cardio a week intensity is the lever (Storoschuk et al., *Sports Med* 2025). Until 10 Dec Friday was a Zone 2 day. Cardio alongside lifting does not blunt muscle or strength (Schumann et al., *Sports Med* 2022).
+- **Steady cardio:** backup level 3 on an interval day: treadmill walking or the bike. Walking has no impact, so the treadmill is fine at any grade. Running stays out until the knees have read 0 for a week, and his legs were not used to impact in the first place. The Climb returns when the knee filter is off.
+- **Copenhagen plank:** cut groin problems by about 40% (Harøy et al., *BJSM* 2019). He strained his in October.
+- **Strength and lifespan:** 30–60 minutes a week of strength training goes with 10–20% lower mortality (Momma et al., *BJSM* 2022). Grip strength predicts mortality (Leong et al., *Lancet* 2015).
+
+## Names and fallbacks
+
+Other names he may see: the incline dumbbell press is also the incline chest press with dumbbells. The Pallof press is also the anti-rotation press or cable press-out.
+
+Fallbacks agreed: a farmer hold in place for the same 60 seconds if there is no floor space. Dead hang or scapular pull-ups if the dumbbells are taken. Not pull-ups: they build the lats and arms, and he cannot yet do them for reps.

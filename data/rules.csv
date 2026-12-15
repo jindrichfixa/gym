@@ -1,0 +1,32 @@
+rule,detail
+Effort,Stop each strength set with reps left in the tank. Week of 7 Dec 2026: 3 reps. Week of 14 Dec 2026: 2 reps. After that: 1–2 reps.
+Progression,Top of the rep range on every set → add the smallest step next session. Not before.
+Testing a weight,"Add weight between sets, not reps within a set. Past 12 reps, end the set and go up a step."
+Finding a start weight,"Barbell lifts with no known weight: empty bar ×10, then sets of 5, adding 10 kg each time (5 kg on presses), until 10–11 reps is all he would manage. Working sets start there."
+Rest,"2–3 minutes on hip thrust, RDL and squat (Schoenfeld et al., JSCR 2016). Fill it with an exercise for other muscles."
+Priority,"The physique goal first, longevity second. Glute and hip work is progressed. Upper body is held. Cardio stays in full."
+Upper body,"Two sets per exercise at the 4 Dec 2026 weights (the work_weight_kg of every exercise with policy hold in data/exercises.csv). Stop at least 4 reps short. No load increases. The one exception, agreed 6 Dec, ended 10 Dec: the left-hand suitcase carry was allowed to progress so the left grip could catch up. Left was 45.7 kg and right 56.1 kg on 4 Dec, a gap of 18.5%. About 10% in favour of the writing hand is ordinary (Petersen et al., Am J Occup Ther 1989), so the target was left within 10% of the right. On 10 Dec the retest read left 52.3 kg and right 53.7 kg, a gap of 2.6%. The condition is met and the left-hand carry is held at 24 kg. A gap above 10% at the 11 Jan 2027 retest restarts it."
+Carries,"Set by time, not distance: 60 seconds a round, unbroken. The hands respond to the load and the seconds under it; metres only measure walking speed. Walked or standing both count for the grip. Rounds and weights: data/plan.csv and data/exercises.csv."
+Order,Hip thrusts go first. Never squats or kickbacks before them.
+Barbells busy,Thursday: do the pulldown or incline press while waiting. Monday: do the Copenhagen planks.
+Hip thrust form,"Ribs down, chin tucked, eyes on the wall ahead. Tuck the pelvis before the bar moves. Stop when hips are level with shoulders and knees. Felt in the lower back means drop the weight."
+Safety,Safety arms just below the bottom of every squat and bench press. He trains alone.
+Back squat,Not until a trainer has watched it once.
+Logging weight,"Total weight moved: both dumbbells together, bar plus plates. One-arm and one-leg lifts: the single load, each side as its own set."
+Set button,Press at the start and the end of every set. Fix Garmin's rep count during the rest.
+One name per exercise,Use the same Garmin exercise name every time.
+Swaps,"Reformer Power may replace Friday's strength part only. The two 4×4 days, Tuesday and Friday, never get swapped."
+Illness,"He decides whether he trains (his instruction, 7 Dec). State the facts once and adjust the session. Head-only symptoms without fever: no measured effect on heart rate response or maximum performance (Weidner et al., MSSE 1997), and moderate training does not make a cold worse or longer (Weidner et al., MSSE 1998). Hard intervals with a cold have not been studied. Fever, chest symptoms, chest pain or dizziness end the session."
+Interval-day backups,"Every interval day comes with four levels: full, reduced intervals, steady Zone 2, and short strength with no glute work. He picks on the day. The table is in docs/heart-rate.md."
+Pain,"A dull ache is fine. Sharp pain in one spot ends that exercise. Chest pain, dizziness or feeling faint ends the session."
+Knee,"The knee filter: while the knees are above 0 out of 10, and until they have read 0 for a full week. A reading above 0 restarts the count. Out: stairs, running and jogging, jumping, loaded deep knee bends (the loaded split squat, heavier goblet squats). In: treadmill walking at any grade, the bike, hip thrusts, RDLs, pull-throughs, kickbacks, hip abduction, leg curls, carries. Substitute, never cancel (his terms, 6 and 7 Dec 2026): glute load is not cut for the knees. It moves to hip thrusts, RDLs, pull-throughs and kickbacks (Plotkin et al., Front Physiol 2023), and cardio moves to a knee-friendly machine. During a session: up to 3 out of 10 and gone by the next morning means carry on. Above 3: switch the exercise or the machine. Swelling, a knee that gives way, or pain that changes how he moves: drop that exercise and report it the same day. Judge the knee the morning after. Based on the pain-monitoring model (Silbernagel et al., Am J Sports Med 2007), with a stricter line because the injury was never specified. After a week at 0, graded knee loading goes back in on purpose: the third goblet set, the split squat from bodyweight, slow step-downs. Whether the filter is on now: NOW.md. Readings: data/knee.csv. History: docs/knee.md."
+Soreness,"Not a measure of progress (Schoenfeld & Contreras, Strength Cond J 2013). Weight on the bar is."
+Protein,"About 1.6 g per kg a day (Morton et al., BJSM 2018). About 117 g at 73.4 kg."
+Body readings,One device per trend. Never compare the Garmin scale with the Checkup.
+One-sided work,Left side first on every one-sided exercise. The right side does only what the left managed.
+Warm-up add-ons,"Before squats and split squats: 10 knee-to-wall rocks on the left ankle. Daily: 5 slow neck turns each way with a 5-second hold, then 5 more to the left. Never forced. Pain or tingling means stop and see a physio."
+Cardio target,VO2max 42.7 on 4 Dec 2026. Target for the March 2027 retest: about 46.
+Sauna,"15 minutes straight after training is fine. Replace fluid and sodium. It is a second load, not recovery."
+Machine hopping,"Fine when machines are free, but only during the easy minutes and for a stated reason. Knee above 3 out of 10 in a round: the remaining rounds go on the bike at 195 W, target 155–165 bpm. The treadmill is never blocked by the knee filter: walking at any grade is in."
+Waist,"Stability work only: Pallof press, dead bug, carries. No weighted sit-ups or side bends."
+Tests keep their schedule,"Grip monthly on the Checkup, before training, best of three per hand. Body composition on the Checkup every 3 months, before training and before any sauna. VO2max on the same treadmill in March 2027, fresh. Not more often: readings a few days apart mostly show the test's noise. One reading does not change the plan: wait for the second."

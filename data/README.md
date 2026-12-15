@@ -1,0 +1,43 @@
+# data/: every number, one file per subject
+
+CSV, UTF-8, comma-separated, one header row, snake_case columns. Dates are `YYYY-MM-DD`. Weights are kg. An empty cell means not recorded. After any change run `python3 tools/build.py`: it checks every file and rebuilds the two derived ones.
+
+Read a file by its header first (`head -1`), then filter with `grep` on an `exercise_id` or a date. Do not read whole files once they are long.
+
+| File | One row per | Written | Columns worth knowing |
+|---|---|---|---|
+| `sets/YYYY-MM.csv` | Set. One file per month | After each session | `session_id`, `exercise_id`, `set`, `side`, `type`, `weight_kg`, `reps`, `rir`, `duration_s`, `notes` |
+| `sessions.csv` | Activity: a Garmin activity, a class, a hike | After each session | `session_id` (`date-N`, in time order), `type`, heart rate, Training Effect, `s_at_or_above_163`, `garmin_url` |
+| `intervals.csv` | 4×4 round | After each interval day | `grade_pct`, `speed_kmh`, `hr_last2_avg`, `hr_last2_peak`, `hr_after_easy`, `power_w`, `state` |
+| `exercises.csv` | Exercise | When a weight, setting or cue changes | `work_weight_kg` and `next_step` (the one home of the current weight), `policy`, `status`, `station`, `attachment`, `setting`, `garmin_name`, cues |
+| `plan.csv` | Exercise in the weekly template | When the structure changes | `day`, `order`, `sets`, `reps`, `condition`. No weights: they are in `exercises.csv` |
+| `records.csv` | Exercise. **Derived** | By `tools/build.py` | `max_weight_kg`, `reps_at_max`, `max_weight_date`, `longest_s`, `last_top_weight_kg`, `last_top_reps` |
+| `progress.csv` | Exercise per day. **Derived** | By `tools/build.py` | `top_weight_kg`, `reps_at_top`, `work_sets`, `total_reps`, `volume_kg` |
+| `rules.csv` | Standing rule | When a rule changes | `rule`, `detail` |
+| `knee.csv` | Knee reading | When he reports one | `reading_0_10`, `when` |
+| `body.csv` | Weigh-in or body scan | When he sends one | One device per trend: filter on `device` |
+| `tape.csv` | Tape measurement | Monthly | Waist, hips, shoulders and the two ratios. Empty until the first one |
+| `checkup.csv` | Technogym Checkup measure | After each Checkup | `area`, `measure`, `value` or `left` and `right` |
+| `equipment.csv` | Item in Sala's open gym | When a label gets read | `to_confirm` lists what is still unread |
+| `open-items.csv` | Thing waiting on him or on a date | As they open and close | `type`, `due`, `status` (`open`, `overdue`, `done`) |
+| `references.csv` | Study | When a new one is cited | `citation`, `finding` |
+
+## Conventions
+
+- **`exercise_id`** is the `id` in `exercises.csv`. A new exercise gets a row there before its first set is logged.
+- **`session_id`** is the date plus the activity's number that day: `2026-12-15-2` is the second activity on 15 Dec 2026.
+- **`weight_kg`** is the total moved: both dumbbells together, bar plus plates. One-arm and one-leg work: the single load, each side as its own row.
+- **`side`**: `L` or `R`. `a` and `b` mean first and second side done, for sets logged before sides were named. The rule is left first, so `a` should be the left. Log `L` and `R` from now on.
+- **`type`**: `work`, `warmup`, `ramp` (finding a weight), `cooldown`, `test`. Warm-ups and cool-downs do not count in the derived files.
+- **`rir`** is reps left in the tank. Empty so far.
+- **`duration_s`** is seconds, for timed sets: carries, planks, cardio blocks.
+- **`policy`** in `exercises.csv`: `progress` (glute and hip work), `hold` (upper body and carries, never progressed), `stability` (core), `none`.
+- **`status`**: `active`, `parked` (returns when a stated condition is met), `backup`, `extra`, `test`, `history` (logged once, not in the plan), `unavailable`.
+- A max in `records.csv` is the heaviest weight logged and the most reps done at it. For a `hold` exercise a max above `work_weight_kg` is an overshoot, not a target.
+- `power_w` for 8 Dec 2026 in `intervals.csv` is the session's figure at 15%, not per round.
+
+## Adding to it
+
+- A new kind of measurement gets its own file with a header, a row in the table above, and its header in `tools/build.py`.
+- More detail on a set (tempo, superset, range of motion) goes in a new column at the end of the `sets` header, added to every month's file and to `tools/build.py` in the same commit.
+- Sets stay in monthly files so no file grows past a few hundred rows. `records.csv` and `progress.csv` answer questions across months without opening them.

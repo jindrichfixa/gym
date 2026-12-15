@@ -1,0 +1,3 @@
+date,device,weight_kg,body_fat_pct,skeletal_muscle_kg,body_water_pct,body_fat_kg,bone_kg,bmi,conditions,notes
+2026-12-03,Garmin scale,73.4,20.5,31.0,58.0,15.0,4.5,24.5,"05:04 at home, before training",Fat in kg worked out from the percentage. Fat-free mass about 58.4 kg (worked out). Bone figure is bone mass
+2026-12-03,Technogym Checkup,74.0,14.7,36.1,62.4,10.9,3.6,24.7,"At Sala, about an hour after the Garmin reading. Before or after training not confirmed","Body score 89 out of 100. Fat-free mass 63.2 kg. Bone figure is bone mineral content. The arrows on the Checkup screen compare it with the Garmin reading, not with an earlier Checkup"

@@ -2,7 +2,7 @@
 
 Last updated: Tue 15 Dec 2026.
 
-This file holds what is known about his life outside the training log, kept because it changes training decisions. The plan, the rules and the session history are in `gym-training-master-context.md`. How to work with him is in `CLAUDE.md`.
+This file holds what is known about his life outside the training log, kept because it changes training decisions. The plan, the rules and the session history are in `data/`, `docs/` and `log/`: `CLAUDE.md` has the map and says how to work with him.
 
 Everything here was stated by him at some point. Where a line is a reading of the facts and not his own words, it says so.
 
@@ -44,7 +44,7 @@ Everything here was stated by him at some point. Where a line is a reading of th
 - **Weight:** he is not concerned about it and does not overthink it. In Nov 2026 he gave a long-term aim of a BMI of about 20 and described his weight as moving up to about 70 kg. The Garmin scale read 73.4 kg on 3 Dec 2026. At 172 cm a BMI of 20 is about 59 kg. The plan does not chase that number: it builds muscle and he is not in a deficit. If he raises the BMI aim again, that gap is the first thing to put in front of him.
 - **Recovery signal:** Garmin's HRV reading.
 - **Sauna:** an infrared sauna after sessions since 30 Oct 2026, usually two rounds with a break of about 7 minutes, heart rate tracked on the watch. The plan treats it as a second load, not as recovery.
-- **Old niggles on the left side:** a groin strain in October 2026 and a knee that was slightly injured around a run on 1 Nov 2026. The knee story since then is in the master file.
+- **Old niggles on the left side:** a groin strain in October 2026 and a knee that was slightly injured around a run on 1 Nov 2026. The knee story since then is in `docs/knee.md`.
 - **Hamstring flexibility work he was given earlier:** deficit Romanian deadlifts, strap PNF stretches lying down, weighted long-hold forward folds.
 
 ## Loads outside the gym
@@ -64,10 +64,10 @@ These do not appear in the training log and still land on the same body.
 ## How he works
 
 - **Technical.** HubSpot architecture and development, CRM and API integration, Stripe, n8n, Python with `uv`, Claude Code, Git, VS Code. His coding defaults: work in small steps, use current APIs, do not over-engineer, prove the root cause before fixing, keep modules short and clearly named. Apply the same to this repository: small scripts, plain files, no frameworks.
-- **Short sessions, fresh starts.** He prefers a new conversation over a long one. The files therefore have to carry the state, and section 0 of the master file must always say what happens next.
+- **Short sessions, fresh starts.** He prefers a new conversation over a long one. The files therefore have to carry the state, and `NOW.md` must always say what happens next.
 - **Dictation.** He dictates most messages. "Oakland" always means Auckland.
 - **Humour.** Deadpan, dry, sardonic. Hitchhiker's Guide to the Galaxy. No warmth for its own sake, no corporate politeness, no closing boilerplate.
-- **Decisions.** He wants the facts once and then makes the call himself. A recurring pattern, recorded in section 11 of the master file: he adds. Extra sets, an early retest, a third interval round.
+- **Decisions.** He wants the facts once and then makes the call himself. A recurring pattern, recorded in `docs/blind-spots.md`: he adds. Extra sets, an early retest, a third interval round.
 
 ## Accounts and tools
 

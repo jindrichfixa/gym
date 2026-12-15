@@ -2,32 +2,39 @@
 
 Training plan, log and coaching context for Jindrich's weekday sessions at Sala Studio, Ponsonby. Private: it holds body, injury and heart-rate data.
 
+This repository is the single source of truth. The Google Sheet "Gym Plan & Training Log" is a mirror for reading on the phone (`docs/sheet.md`).
+
 ## Layout
 
 | Path | What it is |
 |---|---|
-| `CLAUDE.md` | Instructions for the coaching session: how to work, routines, fixed numbers, tools, git |
-| `gym-training-master-context.md` | The single source of context. Section 0 says what happens next |
-| `about-me.md` | Wider context about Jindrich that changes training decisions |
-| `training-log.csv` | One row per set |
-| `sessions.csv` | One row per Garmin activity, with its link |
-| `tools/tcx_summary.py` | Summarises a `.tcx` file exported from a Technogym treadmill or bike. Standard library only |
-| `data/` | The exported machine files, named `YYYY-MM-DD-what.tcx` |
-| `photos/` | The gym's equipment, photographed on 4 and 7 Dec 2026 |
-
-This repository is the single source of truth. The Google Sheet "Gym Plan & Training Log" (https://docs.google.com/spreadsheets/d/17BK3I9dLgpzC_HRDgn7Jfq2IEsziDq5H_8IQiWb6hcA, in the Drive folder "gym") is a mirror for reading on the phone: its Log and Sessions tabs copy the two CSV files row for row, and its other seven tabs copy the plan, rules, exercise guide, setup, equipment and test results. Changes land here first and are then copied to the sheet. The earlier Claude artifact (https://claude.ai/artifact/Dd31uGJnh5Uz5wQNfZcUju) is frozen at 15 Dec 2026.
+| `CLAUDE.md` | Instructions for the coaching session, and the map of where each fact lives |
+| `NOW.md` | The next session and the state of the week. Rewritten after every session |
+| `data/` | Every number, as CSV. `data/README.md` describes each file and column |
+| `data/sets/YYYY-MM.csv` | One row per set, one file per month |
+| `data/exercises.csv` | Each exercise: current weight, what earns the next one, where and how it is done |
+| `data/records.csv`, `data/progress.csv` | Derived by `tools/build.py`: best per exercise, and each exercise day by day |
+| `docs/` | Short documents, one subject each: goals, plan reasoning, heart-rate settings, knees, body, venues, corrections, blind spots |
+| `log/YYYY/YYYY-MM-DD.md` | One file per day: what happened, the verdict, what he said |
+| `raw/tcx/` | Files exported from the Technogym treadmill and bike, named `YYYY-MM-DD-what.tcx` |
+| `raw/photos/` | The gym's equipment, photographed on 4 and 7 Dec 2026 |
+| `tools/build.py` | Checks the CSV files and rebuilds the derived ones. Standard library only |
+| `tools/tcx_summary.py` | Summarises a machine file. Standard library only |
 
 ## Starting a session
 
-Open the folder in Claude Code and ask for the next session, or send a Garmin link or a machine file after one. `CLAUDE.md` tells the session to read the master file and `about-me.md` first.
+Open the folder in Claude Code and ask for the next session, or send a Garmin link or a machine file after one. `CLAUDE.md` tells the session to read `NOW.md` first and then only what the question needs.
 
-## Reading a machine file
+## Commands
 
 ```
-python3 tools/tcx_summary.py data/2026-12-15-treadmill-4x4.tcx --rounds 5:00-9:00,12:00-16:00,19:00-23:00
+python3 tools/build.py            # check data/, rebuild records.csv and progress.csv
+python3 tools/build.py --check    # check only
+python3 tools/tcx_summary.py raw/tcx/2026-12-15-treadmill-4x4.tcx --rounds 5:00-9:00,12:00-16:00,19:00-23:00
+grep barbell_hip_thrust data/progress.csv
 ```
 
-`uv run tools/tcx_summary.py ...` works as well. The script needs nothing installed.
+`uv run tools/...` works as well. Nothing needs installing.
 
 ## Commits
 

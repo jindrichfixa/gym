@@ -1,0 +1,37 @@
+date,area,measure,value,left,right,unit,rating,notes
+2026-12-04,Overall,Wellness Age,35,,,years,,The machine's composite: 3 years under actual age. Not a training target
+2026-12-04,Cardio,Score,59,,,/100,,
+2026-12-04,Cardio,VO2max,42.7,,,ml/min/kg,Average,"From the Technogym Fitness Test on the treadmill that morning. Submaximal estimate that assumes a maximum HR of about 182, run about 20 min after a hard 4-min effort. Garmin's only estimate is 43, from the 1 Nov 2026 run. Target for the March 2027 retest: about 46"
+2026-12-04,Cardio,Fitness test: duration,10:00,,,min:s,,Flat. Finished 06:15 by the treadmill's clock. 1.31 km. Level 9. 8.0 METs. 98 kcal
+2026-12-04,Cardio,Fitness test: speed,7.9,,,km/h,,Average. Stepped from about 6.5 to 8.4
+2026-12-04,Cardio,Fitness test: heart rate,140,,,bpm,,"Average. Maximum 151, which is 83% of 182"
+2026-12-04,Cardio,Fitness test: cadence,149,,,steps/min,,Average. 181 at most
+2026-12-04,Cardio,Fitness test: running power,160,,,W,,Average. 176 at most
+2026-12-04,Cardio,Fitness test: step length,89.9,,,cm,,"Ground contact 186 ms, propulsion 85 ms, flight 139 ms"
+2026-12-04,Strength,Score,56,,,/100,,Grip only. It does not measure whole-body strength
+2026-12-04,Strength,Hand grip,,45.7,56.1,kg,"L Fair, R Good","Left read 18.5% weaker. Whether best of three, and whether before or after that morning's carries, is not known"
+2026-12-04,Mobility,Score,59,,,/100,,
+2026-12-04,Mobility,Neck,,45,57,°,"L Poor, R Average",12° gap
+2026-12-04,Mobility,Shoulder,,194,184,°,"L Excellent, R Good",
+2026-12-04,Mobility,Hips,124,,,°,Good,
+2026-12-04,Mobility,Ankle,,31,35,°,"L Average, R Good",
+2026-12-04,Balance,Score,80,,,/100,,
+2026-12-04,Balance,Balance on one leg,,17.8,18.4,s,"L Good, R Excellent",
+2026-12-03,Body,Score,89,,,/100,,
+2026-12-03,Body,Skeletal muscle mass,36.1,,,kg,Excellent,48.8% of weight
+2026-12-03,Body,Body fat mass,10.9,,,kg,Excellent,14.7% of weight. The Garmin scale read 20.5% an hour earlier
+2026-12-03,Body,Fat-free mass,63.2,,,kg,Excellent,85.4% of weight
+2026-12-03,Body,Soft lean mass,59.6,,,kg,Good,80.5% of weight
+2026-12-03,Body,Total body water,46.2,,,kg,Excellent,62.4% of weight
+2026-12-03,Body,Intracellular water,29.1,,,kg,Average,63% of body water
+2026-12-03,Body,Extracellular water,17.1,,,kg,Average,36.9% of body water
+2026-12-03,Body,Bone mineral content,3.6,,,kg,Excellent,4.9% of weight
+2026-12-03,Body,Phase angle,6.8,,,°,Good,
+2026-12-03,Body,Weight,74,,,kg,Average,The Garmin scale read 73.4 kg that morning
+2026-12-03,Body,BMI,24.7,,,,Average,Dated 4 Dec on the screen
+2026-12-03,Body,Basal metabolic rate,1749,,,kcal,Fair,The rating means nothing for this measure
+2026-12-03,Mind,Score,73,,,/100,,Not a training target
+2026-12-03,Mind,Brain speed,38,,,ms,Good,
+2026-12-03,Mind,Memory,18,,,,Excellent,
+2026-12-03,Mind,Attention,500,,,ms,Average,
+2026-12-10,Strength,Hand grip,,52.3,53.7,kg,"L Good, R Good","Retest after six days (the rule is monthly). About 05:55, after a 5-min bike warm-up, before lifting. Left +6.6 kg, right −2.4 kg since 4 Dec. Gap 2.6%. Whether best of three is not known. Next: Mon 11 Jan 2027"

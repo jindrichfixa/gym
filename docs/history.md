@@ -1,0 +1,18 @@
+# History before 1 Dec 2026
+
+| When | What |
+|---|---|
+| About 2023 to Sep 2026 | Yoga and hot Pilates at East West, four or more mornings a week. Flexibility plateau for about 2.5 years. |
+| Jul 2026 | Hamstring flexibility plan: deficit Romanian deadlift, supine strap PNF, weighted long-hold forward folds. |
+| Sep 2026 | Research on training for longevity. Main gap: cardio fitness. Second gap: heavy progressive strength. |
+| 24 Sep 2026 | First reformer class at Sala. |
+| 1 Oct 2026 | Sala All Energy 30 membership starts. Agreed then: two cardio sessions a week, with a standing Thursday treadmill 4×4. That booking was never made. |
+| 7–8 Oct 2026 | Mild left adductor (groin) strain during ashtanga. Rehab with adductor squeezes and Copenhagen planks. |
+| 30 Oct 2026 on | Infrared sauna after Friday sessions, 63 °C, 15–25 minutes, later two rounds. |
+| 1 Nov 2026 | 11 km road run, done with a slightly injured knee. Severe soreness for days. Shows the aerobic base and the legs' tolerance for impact were behind. Garmin's only VO2max estimate, 43, comes from this run. |
+| Week of 16 Nov | Illness. Two sessions. |
+| Week of 23 Nov | No sessions. |
+
+**Sala bookings, 24 Sep to 20 Nov** (bookings, so the most he could have done): 26 reformer classes (14 Power, 12 Flow), 6 Chroma classes, 4 saunas, 0 treadmill 4×4 sessions. Cardio averaged 0.7 sessions a week. Reformer was four of every five sessions.
+
+**Reading of that history:** reformer won because it is enjoyable and someone else runs the session. Open gym removes the instructor, so the plan and the log have to supply the structure.
