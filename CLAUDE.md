@@ -81,7 +81,7 @@ For a gym-morning list read `NOW.md`, `data/plan.csv` and `data/exercises.csv`. 
 5. Run `python3 tools/build.py`. It checks the files and rebuilds `data/records.csv` and `data/progress.csv`. Fix what it reports.
 6. Write `log/YYYY/YYYY-MM-DD.md`: the verdict, what went wrong and why, what he reported, the next weights. Numbers that are in the CSV files do not need repeating in full.
 7. Rewrite `NOW.md` for the next session.
-8. Copy the new rows to the Google Sheet (`docs/sheet.md`).
+8. Copy the new and changed rows to the Google Sheet, tab by tab, as `docs/sheet.md` lays out.
 9. Reply with the verdict first, then what went wrong and why, the next weight for each exercise, and the next session.
 10. Ask once for anything missing. Reps left in the tank on the last set is always missing.
 
