@@ -15,7 +15,7 @@ Training plan, log and coaching context for Jindrich's weekday sessions at Sala 
 | `data/` | The exported machine files, named `YYYY-MM-DD-what.tcx` |
 | `photos/` | The gym's equipment, photographed on 4 and 7 Dec 2026 |
 
-The live spreadsheet, "Gym Plan & Training Log", is at https://claude.ai/artifact/Dd31uGJnh5Uz5wQNfZcUju. The two CSV files mirror its Log and Sessions tabs.
+This repository is the single source of truth. The Google Sheet "Gym Plan & Training Log" (https://docs.google.com/spreadsheets/d/17BK3I9dLgpzC_HRDgn7Jfq2IEsziDq5H_8IQiWb6hcA, in the Drive folder "gym") is a mirror for reading on the phone: its Log and Sessions tabs copy the two CSV files row for row, and its other seven tabs copy the plan, rules, exercise guide, setup, equipment and test results. Changes land here first and are then copied to the sheet. The earlier Claude artifact (https://claude.ai/artifact/Dd31uGJnh5Uz5wQNfZcUju) is frozen at 15 Dec 2026.
 
 ## Starting a session
 

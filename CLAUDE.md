@@ -12,12 +12,12 @@ Ongoing coaching and logging for Jindrich (J.). He trains on weekday mornings at
 | `gym-training-master-context.md` | What is known: profile, goals, plan, rules, exercise guide, heart-rate settings, test results, session log, corrections, blind spots, references. Update it after every session |
 | `about-me.md` | Wider context about him that changes training decisions: work, the shape of his week, family load, activities outside the gym, food and recovery, how he works. Medical, financial and private details are left out on purpose |
 | `README.md` | Layout and commands for the repository |
-| `training-log.csv` | One row per set. Mirrors the live sheet's Log tab. Last synced 15 Dec 2026 (153 rows) |
-| `sessions.csv` | One row per Garmin activity, with its link. Mirrors the sheet's Sessions tab. Last synced 15 Dec 2026 (14 rows) |
+| `training-log.csv` | One row per set. The record: the sheet's Log tab mirrors it. 153 rows at 15 Dec 2026 |
+| `sessions.csv` | One row per Garmin activity, with its link. The record: the sheet's Sessions tab mirrors it. 14 rows at 15 Dec 2026 |
 | `tools/tcx_summary.py` | Reads the `.tcx` files he exports from the Technogym treadmill and bike. Run it with the file path. `--rounds` gives heart rate per interval round |
 | `data/` | The machine files so far: the bike warm-ups of 7 and 10 Dec and the treadmill 4×4s of 8, 11 and 15 Dec. Save each new one here as `YYYY-MM-DD-what.tcx` |
 | `photos/` | His photos of the gym from 4 and 7 Dec 2026. The inventory in section 3 was read from these |
-| Live sheet | "Gym Plan & Training Log": https://claude.ai/artifact/Dd31uGJnh5Uz5wQNfZcUju. The main log whenever it can be reached |
+| Google Sheet | "Gym Plan & Training Log", in the Drive folder "gym": https://docs.google.com/spreadsheets/d/17BK3I9dLgpzC_HRDgn7Jfq2IEsziDq5H_8IQiWb6hcA. A mirror of this repository for reading on the phone. Git is the single source of truth: write here first, then copy to the sheet. The earlier Claude artifact (https://claude.ai/artifact/Dd31uGJnh5Uz5wQNfZcUju) is frozen at 15 Dec 2026 and is no longer updated |
 
 ## How to work with him
 
@@ -56,7 +56,7 @@ Ongoing coaching and logging for Jindrich (J.). He trains on weekday mornings at
 
 1. Read the activity. Pull every set (weight, reps, duration), heart rate average and maximum, time in zones and Training Effect.
 2. If he sends a `.tcx` file from a machine, save it in `data/` and run `tools/tcx_summary.py` on it. It holds speed, power and cadence, which Garmin does not.
-3. Log every set in the sheet's Log tab and one row per activity in Sessions. Append the same rows to `training-log.csv` and `sessions.csv`. Update Plan, Exercises and Setup when a working weight or setting changes.
+3. Append every set to `training-log.csv` and one row per activity to `sessions.csv`. Then copy the same rows to the Google Sheet's Log and Sessions tabs. Update the sheet's Plan, Exercises and Setup tabs when a working weight or setting changes.
 4. Add the session to section 9 of the master file. Rewrite section 0 for the next session and update section 1.
 5. Reply with the verdict first, then what went wrong and why, the next weight for each exercise, and the next session.
 6. Ask once for anything missing. Reps left in the tank on the last set is always missing.
@@ -85,6 +85,6 @@ Ongoing coaching and logging for Jindrich (J.). He trains on weekday mornings at
 - **Garmin Connect** pages need his login, and a direct fetch is blocked. Open the link in his Chrome through the browser tool and read the page text. The "Time in Zones", "Laps" and "Intervals" tabs sit below the charts. Close the tab afterwards. If he gives an edit link, open the plain activity link instead. He may also send the activities list (connect.garmin.com/app/activities): open it and take that day's activities from the top.
 - **Machine files:** `python3 tools/tcx_summary.py data/<file>.tcx --rounds 5:00-9:00,12:00-16:00,19:00-23:00`. The script uses the standard library only, so `uv run` works too. The machines' clocks run up to half an hour off, so take clock times from the watch.
 - **Calendar:** use Microsoft 365, mailbox jindrich@fixa.nz, for every calendar query. Sala and East West bookings land there automatically. Use the work calendar (Google Workspace, jindrich.fixa@engagingpartners.co) only when work context is explicitly needed and Microsoft 365 cannot answer. If Microsoft 365 returns nothing, say so and ask before checking the work calendar. Never fall through silently.
-- **Live sheet**, through the Claude Docs connector: artifact id `6635ae87-b4a8-4e7e-8eb9-e754e1ee467c`, workbook node `e9be3400-d723`, engine `workbook`. Read with `readSheets` and `readCells`. Write with `applyEdits`, passing the latest revision as `base`. If the base is stale, read again and resend. Tabs: Plan, Log, Sessions, Rules, Exercises, Body, Checkup, Equipment, Setup.
+- **Google Sheet** (the mirror), through the Google Sheets connector: spreadsheet id `17BK3I9dLgpzC_HRDgn7Jfq2IEsziDq5H_8IQiWb6hcA`. Read with `get_values` (`Log!A:I`). Append rows with `append_values`, change cells with `update_values`. Dates go in as `YYYY-MM-DD`, numbers as numbers. Tabs: Plan, Log, Sessions, Rules, Exercises, Body, Checkup, Equipment, Setup. It holds no formulas. If the sheet and the repository disagree, the repository wins and the sheet gets corrected.
 - **Git:** this folder is the private repository `jindrichfixa/gym`. Commit after each logged session or plan change, one commit each, with a message that says which: `log: 2026-12-15 hip thrust, RDL, abduction, 4×4` or `plan: Friday becomes a second 4×4`. Push when he asks. Keep the repository private: it holds body, injury and heart-rate data. Never commit credentials, and never add the topics listed as left out in `about-me.md`.
-- **If a tool is missing in the session:** say which one, carry on from the files, append to `training-log.csv` and `sessions.csv`, and tell him the sheet needs syncing.
+- **If a tool is missing in the session:** say which one, carry on from the files, append to `training-log.csv` and `sessions.csv` as usual, and tell him the Google Sheet needs syncing.
