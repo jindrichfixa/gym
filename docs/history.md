@@ -9,10 +9,12 @@
 | 1 Oct 2026 | Sala All Energy 30 membership starts. Agreed then: two cardio sessions a week, with a standing Thursday treadmill 4×4. That booking was never made. |
 | 7–8 Oct 2026 | Mild left adductor (groin) strain during ashtanga. Rehab with adductor squeezes and Copenhagen planks. |
 | 30 Oct 2026 on | Infrared sauna after Friday sessions, 63 °C, 15–25 minutes, later two rounds. |
-| 1 Nov 2026 | 11 km road run, done with a slightly injured knee. Severe soreness for days. Shows the aerobic base and the legs' tolerance for impact were behind. Garmin's only VO2max estimate, 43, comes from this run. |
-| Week of 16 Nov | Illness. Two sessions. |
+| 1 Nov 2026 | 11 km road run, done with a slightly injured knee. Severe soreness for days. Shows the aerobic base and the legs' tolerance for impact were behind. Garmin's VO2max estimate, 43.2, comes from this run, and it is not usable: the watch read heart rate from the wrist and locked onto his cadence (174 steps a minute, 178 bpm average, 191 maximum). |
+| Week of 16 Nov | Illness. Three Pilates classes on the watch (18, 19, 20 Nov), all easy. |
 | Week of 23 Nov | No sessions. |
 
 **Sala bookings, 24 Sep to 20 Nov** (bookings, so the most he could have done): 26 reformer classes (14 Power, 12 Flow), 6 Chroma classes, 4 saunas, 0 treadmill 4×4 sessions. Cardio averaged 0.7 sessions a week. Reformer was four of every five sessions.
 
 **Reading of that history:** reformer won because it is enjoyable and someone else runs the session. Open gym removes the instructor, so the plan and the log have to supply the structure.
+
+**What Garmin holds, read on 16 Dec 2026.** The watch record starts on 29 Jul 2025. Classes from 23 Sep 2026 are in `data/sessions.csv`; everything is in `data/garmin-activities.csv`. Yoga and Pilates appear on the watch only from April 2026 (60 to 80 classes a quarter from then), so the years before that are not in the data. The venue of 30 classes named only "Pilates" is not in Garmin. Weigh-ins: `data/body.csv`. Sleep and recovery: `data/recovery.csv`.

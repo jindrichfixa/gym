@@ -7,7 +7,7 @@ Read a file by its header first (`head -1`), then filter with `grep` on an `exer
 | File | One row per | Written | Columns worth knowing |
 |---|---|---|---|
 | `sets/YYYY-MM.csv` | Set. One file per month | After each session | `session_id`, `exercise_id`, `set`, `side`, `type`, `weight_kg`, `reps`, `rir`, `duration_s`, `notes` |
-| `sessions.csv` | Activity: a Garmin activity, a class, a hike | After each session | `session_id` (`date-N`, in time order), `type`, heart rate, Training Effect, `s_at_or_above_163`, `garmin_url` |
+| `sessions.csv` | Activity from 23 Sep 2026 on: a Garmin activity, a class, a hike. Plain walks are left out | After each session | `session_id` (`date-N`, in time order), `type`, heart rate, Training Effect, `s_at_or_above_163`, `garmin_url` |
 | `intervals.csv` | 4×4 round | After each interval day | `grade_pct`, `speed_kmh`, `hr_last2_avg`, `hr_last2_peak`, `hr_after_easy`, `power_w`, `state` |
 | `exercises.csv` | Exercise | When a weight, setting or cue changes | `work_weight_kg` and `next_step` (the one home of the current weight), `policy`, `status`, `station`, `attachment`, `setting`, `garmin_name`, cues |
 | `plan.csv` | Exercise in the weekly template | When the structure changes | `day`, `order`, `sets`, `reps`, `condition`. No weights: they are in `exercises.csv` |
@@ -15,7 +15,9 @@ Read a file by its header first (`head -1`), then filter with `grep` on an `exer
 | `progress.csv` | Exercise per day. **Derived** | By `tools/build.py` | `top_weight_kg`, `reps_at_top`, `work_sets`, `total_reps`, `volume_kg` |
 | `rules.csv` | Standing rule | When a rule changes | `rule`, `detail` |
 | `knee.csv` | Knee reading | When he reports one | `reading_0_10`, `when` |
-| `body.csv` | Weigh-in or body scan | When he sends one | One device per trend: filter on `device` |
+| `body.csv` | Weigh-in or body scan, back to Aug 2025 | When he sends one, or from a Garmin export | One device per trend: filter on `device`. `Garmin scale` ends on 3 Dec 2026 and `Garmin scale (Checkup baseline)` starts on 4 Dec: its body-fat, water, muscle and bone figures stepped when he set the Garmin profile to the Checkup's numbers. Weight runs straight through both. The time of day is the start of `conditions` |
+| `recovery.csv` | Day, from 29 Jul 2025. **Derived** | By `tools/garmin_import.py` from an export in `raw/garmin/` | `sleep_h`, `sleep_score`, `rem_min`, `bed_time`, `wake_time`, `resting_hr`, `hrv_night`, `hrv_7d` and its band, `bb_wake` (Body Battery on waking, from 1 Sep 2026), `stress_avg`, `steps` |
+| `garmin-activities.csv` | Garmin activity, every one since Jul 2025, walks included. **Derived** | By `tools/garmin_import.py` | `exercise_load`, Training Effect, `s_zone1` to `s_zone5`. The zones are Garmin's at the time: they moved when the maximum went to 182 in Dec 2026, so do not compare zone time across that |
 | `tape.csv` | Tape measurement | Monthly | Waist, hips, shoulders and the two ratios. Empty until the first one |
 | `checkup.csv` | Technogym Checkup measure | After each Checkup | `area`, `measure`, `value` or `left` and `right` |
 | `equipment.csv` | Item in Sala's open gym | When a label gets read | `to_confirm` lists what is still unread |
