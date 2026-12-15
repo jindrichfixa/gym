@@ -2,7 +2,7 @@
 
 Last updated: Tue 15 Dec 2026, 14:00, after Tuesday's session and a second full audit against the spreadsheet (every cell of the Plan, Rules, Exercises and Setup tabs). Covers everything agreed and logged from Mon 30 Nov to Tue 15 Dec 2026, plus the history pulled in on 1 Dec. Written so that a fresh Claude Code session in the `jindrichfixa/gym` repository can pick up from section 0.
 
-This file is the single source of context for future sessions. The live numbers also sit in the spreadsheet "Gym Plan & Training Log" (https://claude.ai/artifact/Dd31uGJnh5Uz5wQNfZcUju). If the two disagree, the spreadsheet is newer for logged sets and weights, and this file is newer for reasoning and decisions.
+This file is the single source of context for future sessions. The numbers are mirrored in the Google Sheet "Gym Plan & Training Log" (https://docs.google.com/spreadsheets/d/17BK3I9dLgpzC_HRDgn7Jfq2IEsziDq5H_8IQiWb6hcA). If the two disagree, the repository wins: `training-log.csv` and `sessions.csv` for logged sets and activities, this file for everything else. The sheet then gets corrected.
 
 ---
 
@@ -848,7 +848,9 @@ Things that were wrong at first and have been fixed. Do not repeat them.
 
 ## 12. Spreadsheet
 
-"Gym Plan & Training Log": https://claude.ai/artifact/Dd31uGJnh5Uz5wQNfZcUju
+"Gym Plan & Training Log", a Google Sheet in the Drive folder "gym": https://docs.google.com/spreadsheets/d/17BK3I9dLgpzC_HRDgn7Jfq2IEsziDq5H_8IQiWb6hcA
+
+Moved from a Claude artifact to Google Sheets on 15 Dec 2026, all nine tabs cell for cell. The artifact (https://claude.ai/artifact/Dd31uGJnh5Uz5wQNfZcUju) is kept, frozen at that date, and is no longer updated. The sheet is a mirror: git is the single source of truth.
 
 | Tab | Holds |
 |---|---|
@@ -864,11 +866,11 @@ Things that were wrong at first and have been fixed. Do not repeat them.
 
 Log columns: Date, Exercise, Set, Weight (kg), Reps, RIR, Duration (min), Session, Notes. The RIR column (reps left in the tank) is empty so far. The Sessions tab has a Garmin activity link for each session from 3 Dec.
 
-**How a new session reaches it:** through the Claude Docs connector. Artifact id `6635ae87-b4a8-4e7e-8eb9-e754e1ee467c`, workbook node `e9be3400-d723`, engine `workbook`. Read with `readSheets` and `readCells`. Write with `applyEdits`, passing the latest revision as `base`. If the base is stale, read again and resend.
+**How a new session reaches it:** through the Google Sheets connector. Spreadsheet id `17BK3I9dLgpzC_HRDgn7Jfq2IEsziDq5H_8IQiWb6hcA`. Read with `get_values`. Append rows with `append_values`, change cells with `update_values`. The sheet holds no formulas.
 
-**What is and is not in git.** The sheet itself is not: it stays at its link. Two of its nine tabs are mirrored row for row in the CSV files below. The other seven (Plan, Rules, Exercises, Setup, Equipment, Body, Checkup) are covered by sections 3, 5, 6, 8 and 8b of this file, in substance and not cell for cell. The screenshots he sent as evidence (Checkup screens, treadmill summary screens, the grip retest) are not in the repository either: their numbers are in sections 8, 8b and 9.
+**What is and is not in git.** The sheet itself is not: it stays at its link. Two of its nine tabs mirror the CSV files below row for row. The other seven (Plan, Rules, Exercises, Setup, Equipment, Body, Checkup) are covered by sections 3, 5, 6, 8 and 8b of this file, in substance and not cell for cell. The screenshots he sent as evidence (Checkup screens, treadmill summary screens, the grip retest) are not in the repository either: their numbers are in sections 8, 8b and 9.
 
-**Offline copies:** `training-log.csv` mirrors the Log tab, one row per set (153 rows). `sessions.csv` mirrors the Sessions tab, one row per Garmin activity with its link (14 rows). Both last synced 15 Dec 2026, at sheet revision 52. If the sheet cannot be reached, append there and say the sheet needs syncing.
+**The record:** `training-log.csv`, one row per set (153 rows), and `sessions.csv`, one row per Garmin activity with its link (14 rows). The sheet's Log and Sessions tabs mirror them and matched row for row on 15 Dec 2026. Append to the CSV files first, then to the sheet. If the sheet cannot be reached, say it needs syncing.
 
 **Project files,** in the private repository `jindrichfixa/gym`: `CLAUDE.md` (how to work), this file (what is known), `about-me.md` (wider context about him), `README.md` (layout and commands), `training-log.csv` (the sets), `sessions.csv` (the activities), `tools/tcx_summary.py` (reads the files exported from the Technogym machines), `data/` (the machine files so far) and `photos/` (the gym on 4 and 7 Dec).
 
