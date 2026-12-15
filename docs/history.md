@@ -2,7 +2,7 @@
 
 | When | What |
 |---|---|
-| Oct 2024 to Sep 2026 | Yoga and hot Pilates at East West. The mailbox dates it: first enquiry about beginner classes on 3 Jul 2024, account opened 14 Jul 2024, first purchase 22 Oct 2024, first visit by 25 Oct 2024. He had put the start at about 2023; nothing from East West exists before July 2024. Four or more mornings a week holds from 20 Apr 2026. Flexibility plateau by his account. |
+| Oct 2024 to Sep 2026 | Yoga and hot Pilates at East West. The mailbox dates it: first enquiry about beginner classes on 3 Jul 2024, account opened 14 Jul 2024, first purchase 22 Oct 2024, first visit by 25 Oct 2024. He confirmed on 16 Dec 2026: nothing before 2024, which is where the training starts. His last East West class was 16 Dec 2026. Four or more mornings a week holds from 20 Apr 2026. Flexibility plateau by his account. |
 | Jul 2026 | Hamstring flexibility plan: deficit Romanian deadlift, supine strap PNF, weighted long-hold forward folds. |
 | Sep 2026 | Research on training for longevity. Main gap: cardio fitness. Second gap: heavy progressive strength. |
 | 24 Sep 2026 | First reformer class at Sala. |

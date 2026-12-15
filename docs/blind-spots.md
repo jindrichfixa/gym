@@ -3,12 +3,12 @@
 Name one once. Bring it back only when something new happens.
 
 1. **Booked is not done.** The calendar was never the problem. Turning up and doing the planned session was.
-2. **Enjoyable sessions crowd out cardio.** Reformer did this from October. Both cardio days are protected for that reason.
+2. **Enjoyable sessions crowd out cardio.** Reformer did this from October. Both cardio days are protected for that reason. From January 2027 he has unlimited Sala classes, Chroma included, so the pull returns: a class replaces a session of the same kind, it is not added.
 3. **Without fixed settings and a written list, self-guided sessions drift.** Both 3 Dec and 4 Dec ran long for that reason. On 4 Dec it meant three treadmill modes in one morning and none of them the planned workout. The treadmill does not choose the session.
 4. **Chasing soreness or reps.** The measure is weight on the bar at the planned reps.
 5. **Stacking the same muscles on consecutive days.** Fine once, for learning. Not a pattern.
 6. **Trusting single body-fat numbers.** Two devices disagreed by 5.8 points on the same morning.
-7. **Probably overpaying for Sala** if open gym becomes the main use. Decide with real attendance numbers in mid-January.
+7. **Probably overpaying for Sala** if open gym becomes the main use. Closed on 16 Dec 2026: he is renewing the full membership from January, with unlimited classes.
 8. **Reading the Checkup's scores at face value.** "Strength" is grip only, and the body-fat arrows compare two different devices.
 9. **Cardio is the weakest measured area and was the one most often skipped.** VO2max 42.7 is average. The first 4×4 was completed on 8 Dec.
 10. **Letting the knees cancel the cardio.** When the knees complain, the cardio moves to a knee-friendly machine: treadmill walking or the bike. It does not get dropped.

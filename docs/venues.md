@@ -19,13 +19,13 @@ The equipment inventory is `data/equipment.csv`. Where each exercise is done is 
 - A class or an open-gym slot costs 1 credit. Sauna costs 2. Contrast therapy cost 3 when checked in Sep 2026.
 - Cancelling inside 12 hours loses the credit plus $5. A no-show loses the credit plus $10.
 - A pause needs a week's notice, lasts at least two weeks and costs $20.
-- In Sep 2026 Sala listed a gym-only unlimited plan at $99 a month. Check the current price before deciding in January.
+- **From January 2027 his full membership renews: unlimited access to all classes and features, Chroma included** (his statement, 16 Dec 2026). Credits stop being the limit. The gym-only plan at $99 a month, seen in Sep 2026, is no longer under consideration.
 
 **Personal training:** Mon 30 Nov, 11:00, "Posterior Strength" semi-private session with Nicky Birch.
 
 ### East West Yoga, Ponsonby
 
-Hot Pilates Sculpt, Wednesdays 06:15. Done on 2 Dec ("really good"). Wanted every Wednesday for the next two weeks: 9 and 16 Dec. Both were booked. The 9 Dec class was skipped.
+Ended. He trained there from October 2024; the last class was Hot Pilates Sculpt on Wed 16 Dec 2026 ("relatively easy" next to Sala Chroma and the gym sessions). He is not going back (his word, 16 Dec). Every class there was heated. The record is in `data/sessions.csv`.
 
 ### Calendar and tools
 

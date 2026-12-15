@@ -50,10 +50,7 @@ When a file gains a column, a new file appears, or the sheet has drifted:
 
 ## Earlier copies
 
-- "Gym Plan & Training Log v4" (id `1-Yy9JFUgnRuAywaal3WDQCuca_CsSe5pdiCIc1xZMa4`): from before the 2024 East West classes went in on 16 Dec 2026. Frozen. He decides when it is deleted.
-- "Gym Plan & Training Log v3" (id `15Wqym-yrWtY6rQWLsyIIo4B2_ZeJaTnQiYfxrRhQ8sM`): 17 tabs, from before the studio class records went into Sessions on 16 Dec 2026. Frozen. He decides when it is deleted.
-- "Gym Plan & Training Log v2" (id `19yQofeqpEUxLBrkls_2GnHzCjXGHAteBsuwZlu_Q8WE`): the 15-tab sheet from earlier on 16 Dec 2026, before the Recovery and Garmin activities tabs. Frozen. He decides when it is deleted.
-- "Gym Plan & Training Log" (id `17BK3I9dLgpzC_HRDgn7Jfq2IEsziDq5H_8IQiWb6hcA`): the first Google Sheet, with the nine tabs and columns from before the 15 Dec 2026 restructure. Frozen at that date. He decides when it is deleted.
+- The four earlier Google Sheets (the first one, v2, v3 and v4) went to the Drive bin on 16 Dec 2026, on his word. Drive deletes them for good after 30 days.
 - The Claude artifact (https://claude.ai/artifact/Dd31uGJnh5Uz5wQNfZcUju): frozen at 15 Dec 2026, no longer updated.
 
 ## Not in git

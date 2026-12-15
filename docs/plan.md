@@ -7,7 +7,7 @@ The weekly template is `data/plan.csv`. Current weights and the step that earns 
 - Every strength session starts with 5 minutes easy: bike under 100 W or a flat walk, finishing below 125 bpm.
 - He is away camping on 12–14 Dec and 19–26 Dec.
 - Extras if fresh and there is time: dead bug 2×10.
-- Before the two-week Wednesday swap, the template had the full-body session on Wednesday and the second cardio day on Thursday. Decide after the break which version continues.
+- Wednesday is a rest morning from 17 Dec 2026. East West ended on 16 Dec, and the hot class there was a hard day by the watch, not a rest. From January he has unlimited Sala classes. A Chroma class is a hard interval session (Garmin load 134 to 236, maximum heart rate 180 and over, treadmill running): it takes the place of a 4×4, it is not added to the week, and it waits for the knee filter to come off.
 
 ## Why it is built this way
 
