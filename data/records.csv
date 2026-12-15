@@ -1,0 +1,26 @@
+exercise_id,name,policy,status,work_weight_kg,max_weight_kg,reps_at_max,max_weight_date,longest_s,longest_date,first_date,last_date,last_top_weight_kg,last_top_reps,days_trained,sets_logged
+barbell_hip_thrust,Barbell hip thrust,progress,active,100,95,12,2026-11-30,,,2026-11-30,2026-12-15,95,12/12/12,6,17
+barbell_rdl,Barbell RDL,progress,active,40,40,12,2026-12-07,,,2026-12-07,2026-12-15,40,10/10,2,6
+single_leg_hip_thrust,Single-leg hip thrust,progress,active,10,,,,,,2026-12-07,2026-12-07,,20/20/20/20/21/21,1,6
+standing_cable_leg_curl,Standing cable leg curl,progress,active,12.5,10,15,2026-12-07,,,2026-12-07,2026-12-07,10,15/15,1,6
+standing_cable_hip_abduction,Standing cable hip abduction,progress,active,7.5,7.5,16,2026-12-15,,,2026-12-07,2026-12-15,7.5,15/15/16/16/15/16,3,18
+copenhagen_plank,"Copenhagen plank, short lever",progress,active,,,,,30,2026-12-07,2026-12-07,2026-12-07,,,1,4
+cable_pull_through,Cable pull-through,progress,active,35,30,15,2026-12-10,,,2026-12-10,2026-12-10,30,15,1,3
+cable_kickback,Cable kickback,progress,active,17.5,15,15,2026-12-11,,,2026-12-03,2026-12-11,15,15/15/15/15/15/15,2,10
+goblet_box_squat,Goblet box squat,progress,active,30,30,12,2026-12-10,,,2026-12-03,2026-12-10,30,12/12,2,6
+kneeling_cable_pulldown,Kneeling cable pulldown,hold,active,40,40,12,2026-12-10,,,2026-12-03,2026-12-10,40,12/8,2,7
+incline_db_press,Incline dumbbell press,hold,active,28,28,12,2026-12-10,,,2026-12-03,2026-12-10,28,12/12/10,2,6
+seated_cable_row,Seated cable row,hold,active,40,45,8,2026-12-04,,,2026-12-04,2026-12-11,40,12/12,2,6
+cable_face_pull,Cable face pull,hold,active,15,20,12,2026-12-11,,,2026-12-04,2026-12-11,20,12,2,6
+farmer_carry,Farmer carry,hold,active,48,48,,2026-12-04,79,2026-12-08,2026-12-04,2026-12-08,48,,2,6
+suitcase_carry_left,"Suitcase carry, left hand only",hold,active,24,24,,2026-12-08,60,2026-12-08,2026-12-08,2026-12-08,24,,1,2
+pallof_press,Pallof press,stability,active,12.5,10,15,2026-12-03,,,2026-12-03,2026-12-10,10,12/12/12/12,2,6
+treadmill_4x4,Treadmill 4×4,progress,active,,,,,240,2026-12-04,2026-12-04,2026-12-15,,,4,10
+db_rdl,Dumbbell RDL,none,history,,32,12,2026-12-01,,,2026-11-30,2026-12-01,32,12/10,2,5
+one_arm_db_row,One-arm dumbbell row,none,history,,16,16,2026-12-01,,,2026-12-01,2026-12-01,16,12/16,1,2
+weighted_situp,Weighted sit-up,none,history,,28,,2026-11-30,,,2026-11-30,2026-11-30,28,,1,3
+bodyweight_squat,Bodyweight squat,none,history,,,,,,,2026-11-30,2026-11-30,,14,1,1
+run,Treadmill run,none,history,,,,,1200,2026-11-30,2026-11-30,2026-12-01,,,2,3
+treadmill_fitness_test,Technogym Fitness Test (treadmill),none,test,,,,,600,2026-12-04,2026-12-04,2026-12-04,,,1,1
+treadmill_constant_hr,"Treadmill, Constant HR mode",none,history,,,,,360,2026-12-04,2026-12-04,2026-12-04,,,1,1
+treadmill_end_run,"Treadmill, end run",none,history,,,,,457,2026-12-04,2026-12-04,2026-12-04,,,1,1

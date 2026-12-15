@@ -1,0 +1,20 @@
+id,type,item,due,status,notes
+1,report,Knee readings through Mon 21 Dec 2026,2026-12-21,open,0 on 15 Dec restarts the count. Zeros through 21 Dec take the filter off on Tue 22 Dec. The number after the second flare (13 or 14 Dec) was never given
+2,test,"Grip retest on the Checkup: before training, best of three per hand, and not before this date",2027-01-11,open,"10 Dec: left 52.3, right 53.7, a 2.6% gap. A gap above 10% restarts the left-hand carry progression"
+3,report,"How 18%, 18%, 17% goes from fresh on Fri 18 Dec: all three rounds inside 163–172, and whether he finishes able to do one more",2026-12-18,open,The 15 Dec session ran all three rounds after the lifts and ended empty
+4,report,Reps left in the tank on the last set of each exercise,,open,Not recorded for any session so far. Asked once after every session
+5,measure,"Tape measurements: waist at the navel, hips and shoulders at the widest point, first thing in the morning. Monthly",,open,None taken yet. This is how the physique goal is scored. Goes in data/tape.csv
+6,report,"Whether the grip tests were best of three, and whether the 4 Dec one came before or after that morning's carries",,open,The 10 Dec test came after a 5-minute bike warm-up and before any lifting
+7,report,"Labels and photos still missing: dumbbells above 30 kg, kettlebell weights, bar end caps, one chrome tower, the long padded block",,open,See the to_confirm column of data/equipment.csv
+8,report,"Cable pulley numbers that fit him: Pallof press (try 21), seated row (try 4), face pull (try 27)",,open,"When reported, set them in data/exercises.csv"
+9,report,"Whether the 3 Dec body scan was before or after training, and the arm, trunk and leg split if the Checkup shows one",,open,
+10,plan,"The plan for the week of 28 Dec 2026, after the camping trip",2026-12-27,open,Fourth 4×4 round and graded knee loading start after the break
+11,report,"From Thu 10 Dec: reps left on the last hip thrust set, the knees during the goblet squats, the Pallof pulley number",,open,
+12,report,Whether the slot end (06:40 or 07:00) is a hard stop at Sala,,open,"Friday as written takes about 70 minutes. If it is hard, the row and the face pull come out"
+13,admin,Sala Christmas pause request. Last booking is Fri 18 Dec,2026-12-12,overdue,Not confirmed as sent. A pause needs a week's notice
+14,admin,Decide on the Sala membership tier. The four-month minimum ends Sun 31 Jan 2027,2027-01-15,open,Use real attendance from data/sessions.csv. Check the current gym-only price
+15,test,"VO2max retest on the same treadmill: fresh, same time of day",2027-03-31,open,"Target about 46, from 42.7 on 4 Dec 2026"
+16,test,"Checkup body scan, before training and before any sauna",2027-03-05,open,Every 3 months. Early March 2027
+17,arrange,Trainer form check on the back squat. Ask Nicky at the next PT session,,open,Until then the goblet box squat stands in
+18,arrange,Trainer check on one hip thrust set,,open,After the lower-back episode on 3 Dec 2026
+19,plan,"Decide which weekly template continues after the break: Wednesday Pilates, or full body on Wednesday and the second cardio day on Thursday",2026-12-27,open,

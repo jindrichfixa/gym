@@ -1,0 +1,25 @@
+day,session,order,exercise_id,sets,reps,condition,notes
+Mon,Glutes and hamstrings A,0,bike_warmup,1,5 min,,
+Mon,Glutes and hamstrings A,1,barbell_hip_thrust,3,10–12,,First. After warm-ups of 55×8 and 75×3
+Mon,Glutes and hamstrings A,2,barbell_rdl,3,6–10,,After 35×5 as a warm-up
+Mon,Glutes and hamstrings A,3,single_leg_hip_thrust,3,8–12 per leg,While the knee filter is on,
+Mon,Glutes and hamstrings A,3,bulgarian_split_squat,3,8–12 per leg,When the knee filter is off,Replaces the single-leg hip thrust. First set bodyweight
+Mon,Glutes and hamstrings A,4,standing_cable_leg_curl,3,10–15 per leg,,
+Mon,Glutes and hamstrings A,5,standing_cable_hip_abduction,3,15–20 per leg,,
+Mon,Glutes and hamstrings A,6,copenhagen_plank,2,30 s per side,,
+Tue,VO2max,1,treadmill_4x4,3 rounds,"4 min hard, 3 min easy",A 4th round once he is back after 26 Dec 2026,Target 163–172 bpm in the last 2 minutes
+Tue,VO2max,2,farmer_carry,3,60 s,,
+Tue,VO2max,3,suitcase_carry_left,2,60 s,,
+Wed,East West,1,hot_pilates,1,06:15 class,December 2026,Before the two-week Wednesday swap the full-body session was on Wednesday and the second cardio day on Thursday. Decide after the break which continues
+Thu,Full body,0,bike_warmup,1,5 min,,Then 10 knee-to-wall rocks on the left ankle
+Thu,Full body,1,barbell_hip_thrust,3,10–12,While the knee filter is on,First. Added so Thursday is not a light glute day while the squat is held back
+Thu,Full body,2,goblet_box_squat,2,10–12,"2 sets while the knee filter is on, then 3",
+Thu,Full body,3,cable_pull_through,3,12–15,,
+Thu,Full body,4,kneeling_cable_pulldown,2,"10–12, stop at 10",,
+Thu,Full body,5,incline_db_press,2,"10–12, stop at 10",,First to go if the clock runs out
+Thu,Full body,6,pallof_press,2,"10 per side, 2 s hold",,
+Fri,VO2max and glutes,1,treadmill_4x4,3 rounds,"4 min hard, 3 min easy",A 4th round once he is back after 26 Dec 2026,Second 4×4 of the week since 11 Dec 2026. Same settings as Tuesday
+Fri,VO2max and glutes,2,cable_kickback,3,12–15 per leg,,
+Fri,VO2max and glutes,3,standing_cable_hip_abduction,3,15–20 per leg,,
+Fri,VO2max and glutes,4,seated_cable_row,2,"10–12, stop at 10",,
+Fri,VO2max and glutes,5,cable_face_pull,2,15,,With the strength block Friday takes about 70 minutes

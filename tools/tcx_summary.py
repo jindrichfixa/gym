@@ -2,8 +2,8 @@
 """Summarise a .tcx file exported from a Technogym treadmill or bike.
 
 Usage:
-    python3 tools/tcx_summary.py data/2026-12-08-treadmill-4x4.tcx
-    python3 tools/tcx_summary.py data/2026-12-08-treadmill-4x4.tcx --block 60
+    python3 tools/tcx_summary.py raw/tcx/2026-12-08-treadmill-4x4.tcx
+    python3 tools/tcx_summary.py raw/tcx/2026-12-08-treadmill-4x4.tcx --block 60
     python3 tools/tcx_summary.py FILE --rounds 5:00-9:00,12:00-16:00,19:00-23:00
 
 What it prints:
