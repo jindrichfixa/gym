@@ -26,6 +26,8 @@ The next gym session is **Thu 17 Dec, 06:00, Sala open gym: full body, hip thrus
 6. Incline dumbbell press: 2×10 with 14 kg per hand, back pad at 30°. Held. Stop at 10.
 7. Pallof press: 2×10 per side at 12.5 kg with 2-second holds. Single handle, pulley at chest height (try 21).
 
+**On the watch:** the Garmin workout "Thursday - full body" (https://connect.garmin.com/app/workout/1794188427) holds this session step by step: bike warm-up, hip thrust 55×8 and 75×3, then 3×12 at 100, goblet squat 2×12 at 30, pull-through 3×15 at 35, pulldown 2×10 at 40, incline press 2×10 at 28, Pallof press 4×10 at 12.5 (each side its own set, left first). Rests end on the lap button. Built and sent to the vívoactive 6 on 15 Dec. Its rep targets are the top of each range for the progressed lifts and 10 for the held ones. When a weight changes, edit the workout as well. Garmin's library names used in it match the Exercises tab: Indoor Bike, Barbell Hip Thrust with Bench, Goblet Squat, Cable Pull-through, Kneeling Lat Pull-down, Incline Dumbbell Bench Press, Cable Core Press.
+
 If the clock runs out, the incline press goes first. Afterwards he sends the Garmin link. Wanted: reps left on the last hip thrust set, and the pulley number that fitted the Pallof press.
 
 The days after, checked against the calendar on 12 Dec:
