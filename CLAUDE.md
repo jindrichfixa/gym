@@ -23,6 +23,8 @@ Each fact has one home. Change it there and nowhere else.
 | Standing rules: effort, progression, rest, pain, illness, upper body | `data/rules.csv` |
 | Knee readings, the filter, its history | `data/knee.csv`, `docs/knee.md` |
 | What is waiting on him, deadlines, tests due | `data/open-items.csv` |
+| Sleep, HRV, resting heart rate, Body Battery, stress, steps, day by day | `data/recovery.csv` (derived from a Garmin export) |
+| Every Garmin activity since Jul 2025, walks and classes included | `data/garmin-activities.csv` (derived) |
 | Body scans and weigh-ins, tape, the Checkup | `data/body.csv`, `data/tape.csv`, `data/checkup.csv`, `docs/body.md`, `docs/checkup.md` |
 | What is in the room | `data/equipment.csv`, photos in `raw/photos/` |
 | Goals and who he is | `docs/profile.md`, `docs/about-me.md` |
@@ -110,6 +112,7 @@ These do not change from session to session. Current weights and treadmill grade
 
 - **Garmin Connect** pages need his login, and a direct fetch is blocked. Open the link in his Chrome through the browser tool and read the page text. The "Time in Zones", "Laps" and "Intervals" tabs sit below the charts. Close the tab afterwards. If he gives an edit link, open the plain activity link instead. He may also send the activities list (connect.garmin.com/app/activities): open it and take that day's activities from the top.
 - **Machine files:** `python3 tools/tcx_summary.py raw/tcx/<file>.tcx --rounds 5:00-9:00,12:00-16:00,19:00-23:00`. The script uses the standard library only, so `uv run` works too. The machines' clocks run up to half an hour off, so take clock times from the watch.
+- **Garmin history:** the activity list, sleep, HRV, Body Battery and weigh-ins come out of Garmin Connect in his Chrome as one text file in `raw/garmin/`. `python3 tools/garmin_import.py raw/garmin/<file>` rebuilds `data/recovery.csv` and `data/garmin-activities.csv` from it. Refresh it before a weekly verdict or a plan change.
 - **Data check:** `python3 tools/build.py` after every change to `data/`. `--check` verifies without writing.
 - **Calendar:** use Microsoft 365, mailbox jindrich@fixa.nz, for every calendar query. Sala and East West bookings land there automatically. Use the work calendar (Google Workspace, jindrich.fixa@engagingpartners.co) only when work context is explicitly needed and Microsoft 365 cannot answer. If Microsoft 365 returns nothing, say so and ask before checking the work calendar. Never fall through silently.
 - **Google Sheet** (the mirror): see `docs/sheet.md`. Git first, then the sheet. If the sheet and the repository disagree, the repository wins and the sheet gets corrected.

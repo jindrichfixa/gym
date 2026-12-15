@@ -45,6 +45,13 @@ HEADERS = {
     'rules.csv': ['rule', 'detail'],
     'open-items.csv': ['id', 'type', 'item', 'due', 'status', 'notes'],
     'references.csv': ['citation', 'finding'],
+    'recovery.csv': ['date', 'resting_hr', 'sleep_h', 'sleep_score', 'deep_min', 'light_min', 'rem_min', 'awake_min', 'bed_time',
+                     'wake_time', 'sleep_need_min', 'hrv_night', 'hrv_7d', 'hrv_status', 'hrv_band_low', 'hrv_band_high',
+                     'stress_avg', 'bb_charged', 'bb_drained', 'bb_high', 'bb_low', 'bb_wake', 'steps', 'moderate_min',
+                     'vigorous_min', 'active_kcal', 'spo2_sleep_avg', 'respiration_sleep'],
+    'garmin-activities.csv': ['activity_id', 'date', 'start', 'type', 'name', 'duration_min', 'distance_km', 'avg_hr', 'max_hr',
+                              'aerobic_te', 'anaerobic_te', 'exercise_load', 'kcal', 'sets', 's_zone1', 's_zone2', 's_zone3',
+                              's_zone4', 's_zone5', 'moderate_min', 'vigorous_min', 'body_battery', 'elevation_m', 'location'],
 }
 SET_TYPES = {'work', 'warmup', 'ramp', 'cooldown', 'test'}
 SIDES = {'', 'L', 'R', 'a', 'b'}
@@ -118,7 +125,8 @@ def check(tables, sets):
     sessions = {r['session_id']: r['date'] for r in tables['sessions.csv']}
     if len(sessions) != len(tables['sessions.csv']):
         errors.append('sessions.csv: duplicate session_id')
-    for name in ('sessions.csv', 'intervals.csv', 'knee.csv', 'body.csv', 'tape.csv', 'checkup.csv'):
+    for name in ('sessions.csv', 'intervals.csv', 'knee.csv', 'body.csv', 'tape.csv', 'checkup.csv', 'recovery.csv',
+                 'garmin-activities.csv'):
         for r in tables[name]:
             if not is_date(r['date']):
                 errors.append(f"{r['_at']}: bad date {r['date']!r}")

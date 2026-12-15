@@ -25,7 +25,8 @@ DATA = ROOT / 'data'
 TABS = [('Exercises', 'exercises.csv'), ('Records', 'records.csv'), ('Progress', 'progress.csv'), ('Log', None),
         ('Sessions', 'sessions.csv'), ('Intervals', 'intervals.csv'), ('Knee', 'knee.csv'), ('Body', 'body.csv'),
         ('Tape', 'tape.csv'), ('Checkup', 'checkup.csv'), ('Equipment', 'equipment.csv'), ('Rules', 'rules.csv'),
-        ('Open items', 'open-items.csv'), ('References', 'references.csv')]
+        ('Open items', 'open-items.csv'), ('References', 'references.csv'), ('Recovery', 'recovery.csv'),
+        ('Garmin activities', 'garmin-activities.csv')]
 TEXT_COLUMNS = {'date', 'session_id', 'start', 'due', 'max_weight_date', 'longest_date', 'first_date', 'last_date',
                 'reps_at_top', 'last_top_reps', 'count', 'sets', 'reps', 'value', 'left', 'right'}
 

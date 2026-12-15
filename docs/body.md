@@ -13,6 +13,13 @@ Readings are in `data/body.csv` (scale and Checkup body scans) and `data/tape.cs
 - **Checkup:** every 3 months, before training and before any sauna. Next one early March 2027. Its value is the arm, trunk and leg split.
 - Ignore the Checkup's "Wellness Age" and its generated training programme.
 
+### The Garmin series, filled in on 16 Dec 2026
+
+- `data/body.csv` now holds every weigh-in Garmin has: MyFitnessPal entries from Aug 2025 to Jul 2026 (weight only), then the Garmin scale from 7 Oct 2026.
+- **The step on 4 Dec is a setting.** He set the Garmin profile to the Checkup's numbers. Body fat reads 20.5% on 3 Dec and 14.6% on 4 Dec; water, muscle and bone stepped with it. The rows before and after carry different `device` names so the two are never read as one trend. Weight is unaffected.
+- **Weight:** 75.4 kg in Aug 2025, lowest 64.5 on 30 Apr 2026, 70.3 in Jul 2026. Morning scale readings average 72.4 in October, 73.0 in November and 74.7 in December; 75.86 on 16 Dec.
+- Compare morning readings only (04:00 to 08:00). Evening readings run 1 to 2 kg higher.
+
 ### Flagged, not yet discussed
 
 A BMI of 20 is about 59 kg at 172 cm. His fat-free mass is 58–63 kg depending on the device. If that figure is still an aim, it can only be reached by losing muscle, and more muscle goes with longer survival (Srikanthan & Karlamangla, *Am J Med* 2014).
