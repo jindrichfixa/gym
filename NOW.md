@@ -2,7 +2,7 @@
 
 Rewritten after every session and every plan change. It holds only what is true today: the next session, the state of the week, the knee filter, the next few days. Everything else is in the files `CLAUDE.md` maps. Last updated: Wed 16 Dec 2026, after Hot Pilates and the Garmin backfill.
 
-The next gym session is **Thu 17 Dec, 06:00, Sala open gym: full body, hip thrust first at 100 kg.** Booked 06:00–07:00 (calendar checked 12 Dec). Wed 16 Dec's East West Hot Pilates Sculpt is done: 67 minutes, 118 average, 175 maximum, load 118 (`log/2026/2026-12-16.md`). His rating is wanted.
+The next gym session is **Thu 17 Dec, 06:00, Sala open gym: full body, hip thrust first at 100 kg.** Booked 06:00–07:00 (calendar checked 12 Dec). Wed 16 Dec's East West Hot Pilates Sculpt is done: 67 minutes, 118 average, 175 maximum, load 118 (`log/2026/2026-12-16.md`). He rated it relatively easy next to Chroma and the gym sessions. It was his last East West class: Wednesday is a rest morning from here. From January his full Sala membership renews, with unlimited classes, Chroma included; a Chroma class takes the place of a 4×4 and waits for the knee filter to come off.
 
 **Where things stand after Tue 15 Dec.** Tuesday went as written and beyond. Hip thrust: 12, 12, 12 at 95 kg, which earns 100. RDL: 35×10, 40×10, 40×10. Abduction: 15, 16 and 15–16 per leg at 7.5 kg. Then all three interval rounds at 18%, 18%, 17%, where two were planned: 164, 173 and 173 bpm, ending with nothing left. Knees 0 before and after. Both cardio days have been 4×4s since 11 Dec. Upper-body work ran over the plan on 10 and 11 Dec. The left-hand carry is held. Garmin's maximum heart rate is 182 and stands. He is camping from Sat 19 to Sat 26 Dec.
 

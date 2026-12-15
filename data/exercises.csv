@@ -22,7 +22,7 @@ treadmill_4x4,Treadmill 4×4,Treadmill Running,cardio,progress,active,no,Treadmi
 zone2,Zone 2 (backup level 3),,cardio,none,backup,no,Treadmill or bike,Chest strap,"Treadmill: 4.5 km/h at about 8%. Bike: Constant HR mode at 128 bpm, from 110 W",,30–35 minutes at 120–135 bpm,,,Full sentences possible throughout.,Drifting above 135 bpm.,Only when an interval day drops to level 3.
 climb,"Climb (stair climber), Zone 2",Stair Stepper,cardio,none,parked,no,Climb,Chest strap,A level that allows full sentences,,,,Chest strap on.,"Whole foot on each step, steady pace, hands light on the rails.",Leaning on the rails. Drifting above 135 bpm.,Off while the knee filter is on.
 bike_warmup,Bike warm-up,Indoor Bike,warmup,none,active,no,Bike,,5 minutes,,"Under 100 W, finishing below 125 bpm",,Before every strength session.,Easy spin.,Turning it into a workout.,
-hot_pilates,East West Hot Pilates Sculpt,,class,none,active,no,"East West Yoga, Ponsonby",,Wednesday 06:15,,,,,,,In place of the gym on Wednesdays in December 2026.
+hot_pilates,East West Hot Pilates Sculpt,,class,none,history,no,"East West Yoga, Ponsonby",,Wednesday 06:15,,,,,,,"In place of the gym on two Wednesdays in December 2026. 16 Dec was his last East West class."
 back_extension_45,45° back extension,,glute_hip,none,unavailable,no,,,,,,,Pad just below the hip crease.,"Upper back slightly rounded, hinge down, glutes bring you up to straight.",Arching past straight.,Sala has no bench for it. The cable pull-through takes its place.
 db_rdl,Dumbbell RDL,,glute_hip,none,history,no,,Two dumbbells,,,Logged as both dumbbells combined,,,,,30 Nov and 1 Dec 2026 only. Replaced by the barbell RDL.
 one_arm_db_row,One-arm dumbbell row,,upper,none,history,yes,,,,,,,,,,1 Dec 2026 only.
