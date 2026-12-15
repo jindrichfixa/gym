@@ -47,6 +47,10 @@ Ongoing coaching and logging for Jindrich (J.). He trains on weekday mornings at
 5. Any admin deadline that falls that day.
 6. On an interval day, all four levels: full, reduced intervals, steady Zone 2, and a short strength session with no glute work. He picks on the day. If he asks for the full option only, give only that.
 7. The knee filter while it is on: no stairs, no running or jumping, no loaded deep knee bends. Treadmill walking, the bike and all hip-dominant work stay in.
+8. Treadmill intervals as one line per block: minutes, speed, grade. Give the length of each block, not a running clock (his instruction, 10 Dec).
+9. When he says he is below 100%, order the session by what matters for the physique goal: hip thrust and the other glute work first, intervals last, with two rounds as the plan and a third only if the second leaves one more in him (14 Dec).
+
+**During a session** he sends short messages and files from the gym floor: a machine file after the warm-up, a knee number, a photo of a screen. Answer in three or four lines: the reading, the verdict, the next exercise. Log it afterwards with the rest of the session.
 
 **After a session** (he sends a Garmin link, a machine file, screenshots or photos):
 
@@ -78,7 +82,7 @@ Ongoing coaching and logging for Jindrich (J.). He trains on weekday mornings at
 
 ## Tools
 
-- **Garmin Connect** pages need his login, and a direct fetch is blocked. Open the link in his Chrome through the browser tool and read the page text. The "Time in Zones", "Laps" and "Intervals" tabs sit below the charts. Close the tab afterwards. If he gives an edit link, open the plain activity link instead.
+- **Garmin Connect** pages need his login, and a direct fetch is blocked. Open the link in his Chrome through the browser tool and read the page text. The "Time in Zones", "Laps" and "Intervals" tabs sit below the charts. Close the tab afterwards. If he gives an edit link, open the plain activity link instead. He may also send the activities list (connect.garmin.com/app/activities): open it and take that day's activities from the top.
 - **Machine files:** `python3 tools/tcx_summary.py data/<file>.tcx --rounds 5:00-9:00,12:00-16:00,19:00-23:00`. The script uses the standard library only, so `uv run` works too. The machines' clocks run up to half an hour off, so take clock times from the watch.
 - **Calendar:** use Microsoft 365, mailbox jindrich@fixa.nz, for every calendar query. Sala and East West bookings land there automatically. Use the work calendar (Google Workspace, jindrich.fixa@engagingpartners.co) only when work context is explicitly needed and Microsoft 365 cannot answer. If Microsoft 365 returns nothing, say so and ask before checking the work calendar. Never fall through silently.
 - **Live sheet**, through the Claude Docs connector: artifact id `6635ae87-b4a8-4e7e-8eb9-e754e1ee467c`, workbook node `e9be3400-d723`, engine `workbook`. Read with `readSheets` and `readCells`. Write with `applyEdits`, passing the latest revision as `base`. If the base is stale, read again and resend. Tabs: Plan, Log, Sessions, Rules, Exercises, Body, Checkup, Equipment, Setup.
