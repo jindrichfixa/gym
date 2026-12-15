@@ -19,6 +19,7 @@ This repository is the single source of truth. The Google Sheet "Gym Plan & Trai
 | `raw/tcx/` | Files exported from the Technogym treadmill and bike, named `YYYY-MM-DD-what.tcx` |
 | `raw/photos/` | The gym's equipment, photographed on 4 and 7 Dec 2026 |
 | `tools/build.py` | Checks the CSV files and rebuilds the derived ones. Standard library only |
+| `tools/build_sheet.py` | Builds the phone sheet as one `.xlsx`, one tab per CSV. Needs `openpyxl` |
 | `tools/tcx_summary.py` | Summarises a machine file. Standard library only |
 
 ## Starting a session

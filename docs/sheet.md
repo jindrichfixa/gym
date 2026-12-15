@@ -1,30 +1,55 @@
 # The Google Sheet mirror
 
-"Gym Plan & Training Log", in the Drive folder "gym": https://docs.google.com/spreadsheets/d/17BK3I9dLgpzC_HRDgn7Jfq2IEsziDq5H_8IQiWb6hcA
+"Gym Plan & Training Log v2", in the Drive folder "gym": https://docs.google.com/spreadsheets/d/19yQofeqpEUxLBrkls_2GnHzCjXGHAteBsuwZlu_Q8WE
 
-It is a copy of this repository for reading on the phone. Git is the single source of truth: write the CSV files first, then copy to the sheet. If the two disagree, the repository wins and the sheet gets corrected. It holds no formulas.
+Spreadsheet id: `19yQofeqpEUxLBrkls_2GnHzCjXGHAteBsuwZlu_Q8WE`. Built from this repository by `tools/build_sheet.py` on 16 Dec 2026 (NZ time).
 
-It was moved from a Claude artifact on 15 Dec 2026. The artifact (https://claude.ai/artifact/Dd31uGJnh5Uz5wQNfZcUju) is kept, frozen at that date, and is no longer updated.
+It is a copy of this repository for reading on the phone. Git is the single source of truth: write the CSV files first, then the sheet. If the two disagree, the repository wins and the sheet gets corrected. It holds no formulas. Nobody edits it by hand.
 
 ## Tab to file
 
+Every tab has the same columns as its file, in the same order.
+
 | Tab | Source in git |
 |---|---|
+| Plan | `data/plan.csv`, with name, weight, next step, station, attachment and setting looked up in `data/exercises.csv` |
+| Exercises | `data/exercises.csv` |
+| Records | `data/records.csv` |
+| Progress | `data/progress.csv` |
 | Log | `data/sets/*.csv`, all months, oldest first |
 | Sessions | `data/sessions.csv` |
-| Plan | `data/plan.csv`, with name, weight and next step looked up in `data/exercises.csv` |
-| Exercises | `data/exercises.csv`: name, weight, cues, Garmin name, next step |
-| Setup | `data/exercises.csv`: station, attachment, setting |
-| Rules | `data/rules.csv` |
+| Intervals | `data/intervals.csv` |
+| Knee | `data/knee.csv` |
 | Body | `data/body.csv` |
+| Tape | `data/tape.csv` |
 | Checkup | `data/checkup.csv` |
 | Equipment | `data/equipment.csv` |
+| Rules | `data/rules.csv` |
+| Open items | `data/open-items.csv` |
+| References | `data/references.csv` |
 
-## How to write to it
+## Keeping it current
 
-Through the Google Sheets connector. Spreadsheet id `17BK3I9dLgpzC_HRDgn7Jfq2IEsziDq5H_8IQiWb6hcA`. Read with `get_values` (for example `Log!A:K`). Append rows with `append_values`, change cells with `update_values`. Dates go in as `YYYY-MM-DD`, numbers as numbers.
+After each session, through the Google Sheets connector, once git is committed:
+
+1. `append_values` the new rows to Log, Sessions, Intervals, Knee and Progress (the day's new rows of `data/progress.csv`).
+2. `update_values` the rows that changed in Exercises, Plan, Records and Open items. Find the row with `get_values` first.
+3. Dates go in as `YYYY-MM-DD`, numbers as numbers.
 
 If the connector is missing in a session, say so, finish the work in git and tell him the sheet needs syncing.
+
+## Full rebuild
+
+When a file gains a column, a new file appears, or the sheet has drifted:
+
+1. `uv run --with openpyxl tools/build_sheet.py` writes `scratch/gym-sheet.xlsx` (git-ignored).
+2. Upload it with the Drive connector's `create_file` into folder `1ybfB9-mNdFj-WgZJ4NtqVYOs8qfh_Asb`, content type `application/vnd.openxmlformats-officedocument.spreadsheetml.sheet`. Drive converts it to a Google Sheet.
+3. Drive cannot replace an existing sheet's contents, so a rebuild is a new file with a new link. Tell him the new link, put the new id in this file, and ask before the old one goes in the bin.
+
+## Earlier copies
+
+- "Gym Plan & Training Log" (id `17BK3I9dLgpzC_HRDgn7Jfq2IEsziDq5H_8IQiWb6hcA`): the first Google Sheet, with the nine tabs and columns from before the 15 Dec 2026 restructure. Frozen at that date. He decides when it is deleted.
+- The Claude artifact (https://claude.ai/artifact/Dd31uGJnh5Uz5wQNfZcUju): frozen at 15 Dec 2026, no longer updated.
 
 ## Not in git
 
