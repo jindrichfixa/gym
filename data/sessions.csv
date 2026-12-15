@@ -1,46 +1,222 @@
 session_id,date,start,type,venue,name,duration_min,avg_hr,max_hr,aerobic_te,anaerobic_te,exercise_load,kcal,his_rating,s_at_or_above_163,garmin_url,notes
-2026-09-23-1,2026-09-23,06:13,class,,Pilates,66.5,127,175,3.4,2.6,102,453,,,https://connect.garmin.com/app/activity/24461014832,
-2026-09-24-1,2026-09-24,05:54,class,,Pilates,60.8,103,145,1.1,,10,265,,,https://connect.garmin.com/app/activity/24473660217,
-2026-09-29-1,2026-09-29,05:58,class,Sala,HIIT - Chroma Blue - fully body,61.2,142,182,4.3,3.6,202,504,,,https://connect.garmin.com/app/activity/24532348195,
-2026-09-30-1,2026-09-30,05:58,class,Sala,Pilates Flow,62,96,167,0.6,1,14,224,,,https://connect.garmin.com/app/activity/24545278743,
-2026-10-01-1,2026-10-01,05:57,class,Sala,Pilates Flow,58.1,108,146,1.6,,14,271,,,https://connect.garmin.com/app/activity/24557943393,
-2026-10-05-1,2026-10-05,05:52,class,,Pilates Strength,62,106,145,2,,18,299,,,https://connect.garmin.com/app/activity/24606637811,
-2026-10-06-1,2026-10-06,05:55,class,Sala,HITT Chroma Blue - Full Body,61.6,140,180,3.8,2.2,134,508,,,https://connect.garmin.com/app/activity/24617552633,
-2026-10-07-1,2026-10-07,06:11,class,,Ashtanga Yoga,68,99,131,0.8,,8,262,,,https://connect.garmin.com/app/activity/24630865603,
-2026-10-08-1,2026-10-08,06:00,class,,Pilates,70.4,102,132,0.8,,8,288,,,https://connect.garmin.com/app/activity/24643714348,
-2026-10-12-1,2026-10-12,05:56,class,Sala,Pilates reformer,62,99,144,0.7,0.6,12,258,,,https://connect.garmin.com/app/activity/24690013065,
-2026-10-13-1,2026-10-13,05:57,class,Sala,Pilates Reformer,60,100,142,1,0.1,11,398,,,https://connect.garmin.com/app/activity/24700846650,
-2026-10-14-1,2026-10-14,05:57,class,Sala,Pilates Flow,73.6,94,127,0.5,,4,264,,,https://connect.garmin.com/app/activity/24713309651,
-2026-10-15-1,2026-10-15,05:52,class,Sala,Pilates Flow,64.1,100,125,0.8,,7,251,,,https://connect.garmin.com/app/activity/24724923630,
-2026-10-16-1,2026-10-16,05:49,class,Sala,Pilates Reformer Power,67.3,106,149,2.1,1,26,316,,,https://connect.garmin.com/app/activity/24736998792,
-2026-10-19-1,2026-10-19,06:00,class,,Pilates,61.2,99,139,1.3,0.3,12,268,,,https://connect.garmin.com/app/activity/24771692431,
-2026-10-20-1,2026-10-20,05:56,class,,Pilates,63,92,136,0.8,,7,221,,,https://connect.garmin.com/app/activity/24782748844,
-2026-10-21-1,2026-10-21,05:55,class,,Pilates,72.1,104,147,1.5,0.2,13,320,,,https://connect.garmin.com/app/activity/24795132650,
-2026-10-22-1,2026-10-22,05:53,class,,Pilates,70,115,153,2.4,1.4,39,394,,,https://connect.garmin.com/app/activity/24806802284,
-2026-10-23-1,2026-10-23,05:53,class,,Pilates,64.7,94,142,1.7,0.4,16,241,,,https://connect.garmin.com/app/activity/24817930601,
-2026-10-27-1,2026-10-27,05:54,class,,Pilates,135.9,103,153,2.2,0.1,22,554,,,https://connect.garmin.com/app/activity/24861314088,"2:16 on the watch: one class and whatever followed it, not stopped in between"
-2026-10-28-1,2026-10-28,05:53,class,,Pilates,57.8,77,132,0.4,,3,119,,,https://connect.garmin.com/app/activity/24872465673,
-2026-10-29-1,2026-10-29,05:54,class,,HIIT,62.5,146,192,4.5,3.7,218,553,,,https://connect.garmin.com/app/activity/24884628194,"Maximum 192 is a wrist reading, no chest strap. Not evidence against a maximum of 182"
-2026-10-30-1,2026-10-30,05:58,class,,Pilates,56.5,111,144,2.1,0.1,21,301,,,https://connect.garmin.com/app/activity/24896131698,
+2025-01-04-1,2025-01-04,09:00,class,East West,Ashtanga (90 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-01-06-1,2025-01-06,18:00,class,East West,Ashtanga (60 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-01-08-1,2025-01-08,07:30,class,East West,Ashtanga (75 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-01-10-1,2025-01-10,16:30,class,East West,Yin Yoga,,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-01-13-1,2025-01-13,06:15,class,East West,Ashtanga (60 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-01-15-1,2025-01-15,16:30,class,East West,Ashtanga (60 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-01-16-1,2025-01-16,18:00,class,East West,Ashtanga (75 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-01-17-1,2025-01-17,16:30,class,East West,Yin Yoga,,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-02-12-1,2025-02-12,16:30,class,East West,Ashtanga (60 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-02-19-1,2025-02-19,16:30,class,East West,Ashtanga (60 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-02-20-1,2025-02-20,18:00,class,East West,Ashtanga (75 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-02-24-1,2025-02-24,06:15,class,East West,Ashtanga (60 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-02-26-1,2025-02-26,16:30,class,East West,Ashtanga (60 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-03-10-1,2025-03-10,06:15,class,East West,Ashtanga (60 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-03-12-1,2025-03-12,16:30,class,East West,Ashtanga (60 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-03-17-1,2025-03-17,06:15,class,East West,Ashtanga (60 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-03-19-1,2025-03-19,16:30,class,East West,Ashtanga (60 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-03-28-1,2025-03-28,16:30,class,East West,Yin Yoga,,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-03-31-1,2025-03-31,06:15,class,East West,Ashtanga (60 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-04-02-1,2025-04-02,16:30,class,East West,Ashtanga (60 min),,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-05-28-1,2025-05-28,06:15,class,East West,Dynamic Flow,,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-06-04-1,2025-06-04,06:15,class,East West,Dynamic Flow,,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-06-11-1,2025-06-11,06:15,class,East West,Dynamic Flow,,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-06-25-1,2025-06-25,06:15,class,East West,Dynamic Flow,,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-07-09-1,2025-07-09,06:15,class,East West,Dynamic Flow,,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-07-16-1,2025-07-16,06:15,class,East West,Dynamic Flow,,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-07-29-1,2025-07-29,16:53,class,,4x4 Stationary Bike,9,135,168,2.1,1.2,38,101,,,https://connect.garmin.com/app/activity/19880256633,
+2025-08-03-1,2025-08-03,22:48,strength,,Strength,7.1,76,109,,,1,22,,,https://connect.garmin.com/app/activity/19935079731,
+2025-08-04-1,2025-08-04,19:56,strength,,Strength,12.8,96,124,0.6,,7,71,,,https://connect.garmin.com/app/activity/19944370965,
+2025-08-10-1,2025-08-10,21:44,other,,Cardio,30.3,103,155,2,0.5,28,179,,,https://connect.garmin.com/app/activity/20010918811,
+2025-08-11-1,2025-08-11,17:31,strength,,Strength,18.9,105,145,1.2,,13,123,,,https://connect.garmin.com/app/activity/20019266145,
+2025-08-12-1,2025-08-12,20:22,class,,Mobility,19.3,108,157,1.8,1.4,33,134,,,https://connect.garmin.com/app/activity/20031427830,
+2025-08-16-1,2025-08-16,22:13,strength,,Strength,83.2,90,133,0.8,,9,330,,,https://connect.garmin.com/app/activity/20076068254,
+2025-08-17-1,2025-08-17,19:58,bike,,Indoor Cycling,55.9,100,149,1.3,0.1,15,274,,,https://connect.garmin.com/app/activity/20084600172,
+2025-08-19-1,2025-08-19,20:55,bike,,Indoor Cycling,15.7,92,137,0.5,0.1,6,76,,,https://connect.garmin.com/app/activity/20106307137,
+2025-08-20-1,2025-08-20,17:46,class,,Plates Strength Kenko,60.2,108,161,2.1,2.5,66,412,,,https://connect.garmin.com/app/activity/20116821972,
+2025-08-21-1,2025-08-21,19:58,bike,,Indoor Cycling,5.8,94,107,0.1,,2,30,,,https://connect.garmin.com/app/activity/20128047045,
+2025-08-21-2,2025-08-21,20:51,class,,Plates yt,11.1,100,127,0.5,,6,68,,,https://connect.garmin.com/app/activity/20128421475,
+2025-08-22-1,2025-08-22,22:46,class,,Pilates,37.1,103,135,1.3,,14,223,,,https://connect.garmin.com/app/activity/20140095782,
+2025-08-24-1,2025-08-24,11:08,run,Outdoors,Auckland Running,10,79,88,0.1,,2,32,,,https://connect.garmin.com/app/activity/20156442347,
+2025-08-30-1,2025-08-30,12:30,class,,Pilates,31.5,93,128,0.5,0.2,7,142,,,https://connect.garmin.com/app/activity/20229039995,
+2025-09-01-1,2025-09-01,12:30,bike,,San Francisco eBiking,54.9,123,166,3.5,2.3,80,339,,,https://connect.garmin.com/app/activity/20250270542,
+2025-09-01-2,2025-09-01,14:25,bike,,Sausalito eBiking,129.8,109,150,2.9,0.7,39,563,,,https://connect.garmin.com/app/activity/20251383998,
+2025-09-10-1,2025-09-10,21:15,class,,Pilates,23.7,110,144,2.1,0.9,25,149,,,https://connect.garmin.com/app/activity/20339865859,
+2025-09-21-1,2025-09-21,16:13,hike,Outdoors,Auckland Hiking,78.9,119,163,3.2,2.6,91,457,,,https://connect.garmin.com/app/activity/20451631474,
+2025-10-10-1,2025-10-10,16:30,class,East West,Yin Yoga,,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2025-11-01-1,2025-11-01,09:19,hike,Outdoors,Auckland Mountaineering,446.2,127,169,4.7,3.8,233,2418,,,https://connect.garmin.com/app/activity/20855037335,
+2025-11-02-1,2025-11-02,08:50,run,Outdoors,Auckland Running,15.1,119,172,2.5,1.7,43,121,,,https://connect.garmin.com/app/activity/20862705553,
+2025-11-02-2,2025-11-02,09:10,run,Outdoors,Auckland Running,106.5,150,190,5,4,434,785,,,https://connect.garmin.com/app/activity/20863271579,
+2025-11-15-1,2025-11-15,07:38,hike,Outdoors,Hunting,260.7,85,116,0.6,,6,683,,,https://connect.garmin.com/app/activity/20999699972,
+2025-11-15-2,2025-11-15,16:31,hike,Outdoors,Hunting,200.8,111,146,2.1,,24,852,,,https://connect.garmin.com/app/activity/20999700721,
+2025-11-23-1,2025-11-23,09:03,hike,Outdoors,Auckland Mountaineering,211.9,91,128,0.9,,8,647,,,https://connect.garmin.com/app/activity/21074242810,
+2025-12-13-1,2025-12-13,16:17,hike,Outdoors,Auckland Hiking,46.1,108,144,1.8,,14,245,,,https://connect.garmin.com/app/activity/21243037113,
+2026-02-01-1,2026-02-01,10:34,hike,Outdoors,Auckland Mountaineering,116.6,98,125,0.6,,5,436,,,https://connect.garmin.com/app/activity/21725190432,
+2026-02-05-1,2026-02-05,06:09,class,East West,Dynamic Flow,63.9,101,137,1.4,,11,256,,,https://connect.garmin.com/app/activity/21764852086,"Heated room, as every East West class is"
+2026-02-21-1,2026-02-21,10:05,hike,Outdoors,Auckland Mountaineering,164,97,123,1,,7,571,,,https://connect.garmin.com/app/activity/21933070931,
+2026-02-28-1,2026-02-28,11:30,class,East West,Eastwest Fest,,,,,,,,,,,"Booked and attended by East West's record. Not on the watch. Heated room, as every East West class is"
+2026-03-13-1,2026-03-13,06:03,class,East West,Dynamic Flow,60.1,110,155,2.2,1.8,37,277,,,https://connect.garmin.com/app/activity/22152236775,"Heated room, as every East West class is"
+2026-04-08-1,2026-04-08,06:15,class,East West,Hot Pilates,58.9,136,186,4.4,3.6,207,448,,,https://connect.garmin.com/app/activity/22444156217,
+2026-04-09-1,2026-04-09,08:00,hike,Outdoors,Auckland Hiking,112.1,107,132,1.4,,10,456,,,https://connect.garmin.com/app/activity/22459410962,
+2026-04-10-1,2026-04-10,06:18,class,East West,Heated Dynamic Flow,60.1,103,145,1.9,0.5,18,239,,,https://connect.garmin.com/app/activity/22469918517,
+2026-04-15-1,2026-04-15,06:15,class,East West,Hot Pilates,60,113,167,2.7,2.5,68,310,,,https://connect.garmin.com/app/activity/22527243362,
+2026-04-17-1,2026-04-17,06:18,class,East West,Heated Dynamic Flow,60.4,96,151,1.5,0.4,14,204,,,https://connect.garmin.com/app/activity/22551433699,
+2026-04-20-1,2026-04-20,06:14,class,East West,Heated Power Yoga,60,98,121,0.8,,6,204,,,https://connect.garmin.com/app/activity/22587051814,
+2026-04-21-1,2026-04-21,06:19,class,East West,Heated Dynamic Flow,62.3,95,139,0.8,,6,208,,,https://connect.garmin.com/app/activity/22597876913,
+2026-04-23-1,2026-04-23,06:13,class,East West,Heated Power Yoga,62.7,105,142,2.1,0.2,21,262,,,https://connect.garmin.com/app/activity/22622811117,
+2026-04-24-1,2026-04-24,06:18,class,East West,Heated Dynamic Flow,93.7,100,145,1.1,0.1,10,332,,,https://connect.garmin.com/app/activity/22635058894,
+2026-04-28-1,2026-04-28,06:16,class,East West,Heated Dynamic Flow,61,92,122,0.6,,5,191,,,https://connect.garmin.com/app/activity/22681694340,
+2026-04-29-1,2026-04-29,06:17,class,East West,Hot Pilates Sculpt,69.8,122,182,3.6,2.1,100,412,,,https://connect.garmin.com/app/activity/22694382173,
+2026-04-30-1,2026-04-30,06:15,class,East West,Heated Power Yoga,61.6,111,148,2.4,1,35,297,,,https://connect.garmin.com/app/activity/22706453316,
+2026-05-01-1,2026-05-01,06:13,class,East West,Heated Dynamic Flow,68.1,112,159,2.8,1.8,53,316,,,https://connect.garmin.com/app/activity/22717827818,
+2026-05-02-1,2026-05-02,10:59,class,East West,Hot Pilates Sculpt,67,117,166,2.7,1.7,51,350,,,https://connect.garmin.com/app/activity/22731695025,
+2026-05-03-1,2026-05-03,07:31,class,East West,Heated Dynamic Flow,61.3,94,138,1,,8,190,,,https://connect.garmin.com/app/activity/22742820824,
+2026-05-04-1,2026-05-04,06:13,class,East West,Heated Power Yoga,69.2,105,154,2.5,2.2,52,282,,,https://connect.garmin.com/app/activity/22754079023,
+2026-05-05-1,2026-05-05,06:15,class,East West,Heated Dynamic Flow,64.3,95,123,0.6,,5,203,,,https://connect.garmin.com/app/activity/22765292823,
+2026-05-06-1,2026-05-06,06:18,class,East West,Hot Pilates Sculpt,60.9,133,187,3.8,3.7,181,417,,,https://connect.garmin.com/app/activity/22777345950,
+2026-05-07-1,2026-05-07,06:12,class,East West,Heated Power Yoga,60.2,105,145,2.1,0.4,24,241,,,https://connect.garmin.com/app/activity/22789625414,
+2026-05-08-1,2026-05-08,06:09,class,East West,Heated Dynamic Flow,83.3,105,149,2.1,0.5,21,328,,,https://connect.garmin.com/app/activity/22801125139,
+2026-05-08-2,2026-05-08,16:25,class,East West,Candlelight Yin,75.2,77,133,0.2,,2,134,,,https://connect.garmin.com/app/activity/22804394386,"Heated room, as every East West class is"
+2026-05-10-1,2026-05-10,07:25,class,East West,Heated Dynamic Flow,78.7,95,143,1.5,0.1,15,258,,,https://connect.garmin.com/app/activity/22825387385,
+2026-05-11-1,2026-05-11,06:10,class,East West,Heated Power Yoga,118.1,101,142,1.6,0.1,15,400,,,https://connect.garmin.com/app/activity/22836820477,
+2026-05-12-1,2026-05-12,06:10,class,East West,Heated Dynamic Flow,70.2,91,136,0.8,,7,207,,,https://connect.garmin.com/app/activity/22847207113,
+2026-05-13-1,2026-05-13,06:09,class,East West,Hot Pilates Sculpt,69.2,122,181,3.9,3.5,174,417,,,https://connect.garmin.com/app/activity/22859446498,
+2026-05-14-1,2026-05-14,06:15,class,East West,Heated Power Yoga,63,108,149,2.1,0.8,30,268,,,https://connect.garmin.com/app/activity/22871282718,
+2026-05-15-1,2026-05-15,06:12,class,East West,Heated Dynamic Flow,66.4,99,132,1.2,,11,232,,,https://connect.garmin.com/app/activity/22882703613,
+2026-05-17-1,2026-05-17,07:28,class,East West,Heated Dynamic Flow,70.6,102,153,2.2,1.8,43,282,,,https://connect.garmin.com/app/activity/22905651298,
+2026-05-19-1,2026-05-19,06:06,class,East West,Heated Dynamic Flow,76.7,100,151,1.8,0.7,25,289,,,https://connect.garmin.com/app/activity/22927907970,
+2026-05-20-1,2026-05-20,06:16,class,East West,Hot Pilates Sculpt,65.3,114,161,2.2,2,49,340,,,https://connect.garmin.com/app/activity/22940553498,
+2026-05-21-1,2026-05-21,06:13,class,East West,Heated Power Yoga,66.4,108,158,2,2,42,290,,,https://connect.garmin.com/app/activity/22952475785,
+2026-05-22-1,2026-05-22,06:10,class,East West,Heated Dynamic Flow,66.6,107,144,2,0.6,28,286,,,https://connect.garmin.com/app/activity/22964657426,
+2026-05-23-1,2026-05-23,10:59,class,East West,Hot Pilates Sculpt,74,112,172,2.7,2.2,80,722,,,https://connect.garmin.com/app/activity/22977778669,
+2026-05-24-1,2026-05-24,07:28,class,East West,Heated Dynamic Flow,76.9,103,145,1.3,,14,292,,,https://connect.garmin.com/app/activity/22987997246,
+2026-05-25-1,2026-05-25,06:12,class,East West,Hot Pilates Sculpt,85.6,116,171,2.7,2.4,89,437,,,https://connect.garmin.com/app/activity/22999916789,
+2026-05-26-1,2026-05-26,06:12,class,East West,Heated Dynamic Flow,67,91,137,0.7,,9,203,,,https://connect.garmin.com/app/activity/23011550462,
+2026-05-27-1,2026-05-27,06:09,class,East West,Hot Pilates Sculpt,76.5,112,177,2.7,2,75,377,,,https://connect.garmin.com/app/activity/23023506205,
+2026-05-29-1,2026-05-29,06:06,class,East West,Heated Dynamic Flow,87.5,95,149,1.5,0.4,20,281,,,https://connect.garmin.com/app/activity/23048396041,
+2026-05-30-1,2026-05-30,10:56,class,East West,Hot Pilates Sculpt,151.8,100,163,2.6,1.7,64,540,,,https://connect.garmin.com/app/activity/23061833017,
+2026-05-31-1,2026-05-31,07:28,class,East West,Heated Dynamic Flow,91.7,93,132,0.6,,6,271,,,https://connect.garmin.com/app/activity/23072345227,
+2026-06-02-1,2026-06-02,06:09,class,East West,Heated Dynamic Flow,123.6,89,132,0.4,,4,332,,,https://connect.garmin.com/app/activity/23095898201,
+2026-06-03-1,2026-06-03,06:12,class,East West,Hot Pilates Sculpt,78.8,112,174,2.8,2.4,79,386,,,https://connect.garmin.com/app/activity/23108006596,
+2026-06-04-1,2026-06-04,06:14,class,East West,Heated Power Yoga,69.6,103,139,1.7,0.3,21,271,,,https://connect.garmin.com/app/activity/23120417457,
+2026-06-05-1,2026-06-05,06:09,class,East West,Heated Dynamic Flow,216.7,91,159,0.5,1.3,19,604,,,https://connect.garmin.com/app/activity/23133328079,
+2026-06-06-1,2026-06-06,11:25,hike,Outdoors,Auckland Mountaineering,128.3,89,126,0.5,,5,367,,,https://connect.garmin.com/app/activity/23145680530,
+2026-06-08-1,2026-06-08,06:14,class,East West,Hot Pilates Sculpt,70.9,110,176,2.1,2,49,334,,,https://connect.garmin.com/app/activity/23168729727,
+2026-06-09-1,2026-06-09,06:14,class,East West,Heated Dynamic Flow,73.5,87,142,0.4,,4,195,,,https://connect.garmin.com/app/activity/23179549495,
+2026-06-10-1,2026-06-10,06:15,class,East West,Hot Pilates Sculpt,77.3,110,161,2.4,1.6,45,373,,,https://connect.garmin.com/app/activity/23192100136,
+2026-06-11-1,2026-06-11,06:10,class,East West,Heated Power Yoga,83.5,96,132,0.9,,8,280,,,https://connect.garmin.com/app/activity/23204507273,
+2026-06-12-1,2026-06-12,06:11,class,East West,Heated Dynamic Flow,82.2,95,135,0.7,,6,268,,,https://connect.garmin.com/app/activity/23216313441,
+2026-06-14-1,2026-06-14,07:21,class,East West,Heated Dynamic Flow,87.2,91,143,0.6,,5,256,,,https://connect.garmin.com/app/activity/23239107348,
+2026-06-15-1,2026-06-15,06:14,class,East West,Hot Pilates Sculpt,79,111,163,2.4,1.7,46,371,,,https://connect.garmin.com/app/activity/23250811523,
+2026-06-16-1,2026-06-16,06:08,class,East West,Heated Dynamic Flow,81.4,90,140,0.5,,4,237,,,https://connect.garmin.com/app/activity/23262168287,
+2026-06-17-1,2026-06-17,06:10,class,East West,Hot Pilates Sculpt,120.6,110,172,2.8,1.5,62,516,,,https://connect.garmin.com/app/activity/23274856948,
+2026-06-18-1,2026-06-18,06:14,class,East West,Heated Power Yoga,72.7,97,126,0.8,,7,251,,,https://connect.garmin.com/app/activity/23287481629,
+2026-06-19-1,2026-06-19,06:14,class,East West,Heated Dynamic Flow,63.9,95,131,0.7,,7,214,,,https://connect.garmin.com/app/activity/23299119713,
+2026-06-22-1,2026-06-22,06:15,class,East West,Hot Pilates Sculpt,91.8,114,168,2.9,1.7,56,443,,,https://connect.garmin.com/app/activity/23332949915,
+2026-06-23-1,2026-06-23,06:09,class,East West,Heated Dynamic Flow,123.7,96,144,1.1,0.5,13,396,,,https://connect.garmin.com/app/activity/23344055959,
+2026-06-24-1,2026-06-24,06:11,class,East West,Hot Pilates Sculpt,71.5,107,168,3.2,2.2,78,966,,,https://connect.garmin.com/app/activity/23357357099,
+2026-06-25-1,2026-06-25,06:24,class,East West,Heated Power Yoga,66.7,100,137,1.2,,9,583,,,https://connect.garmin.com/app/activity/23368696201,
+2026-06-26-1,2026-06-26,06:08,class,East West,Heated Dynamic Flow,87.2,95,142,0.7,,5,284,,,https://connect.garmin.com/app/activity/23379119072,
+2026-06-29-1,2026-06-29,06:12,class,,Pilates,67.5,112,176,2.5,1.5,41,355,,,https://connect.garmin.com/app/activity/23411182057,
+2026-06-30-1,2026-06-30,06:11,class,East West,Heated Dynamic Flow,151.2,90,128,0.6,,4,428,,,https://connect.garmin.com/app/activity/23422735394,
+2026-07-01-1,2026-07-01,06:15,class,East West,Hot Pilates Sculpt,64.1,123,175,3.5,2.2,97,404,,,https://connect.garmin.com/app/activity/23434312101,
+2026-07-02-1,2026-07-02,06:11,class,East West,Heated Power Yoga,67.4,101,147,1.9,0.2,16,257,,,https://connect.garmin.com/app/activity/23446127778,
+2026-07-03-1,2026-07-03,06:07,class,East West,Heated Dynamic Flow,72.2,103,143,2,0.2,18,287,,,https://connect.garmin.com/app/activity/23457966847,
+2026-07-03-2,2026-07-03,17:51,run,Outdoors,Auckland Running,34.6,90,128,0.7,,5,112,,,https://connect.garmin.com/app/activity/23461318563,
+2026-07-06-1,2026-07-06,06:12,class,East West,Hot Pilates Sculpt,155.5,115,168,3.3,2.3,88,708,,,https://connect.garmin.com/app/activity/23492613218,
+2026-07-07-1,2026-07-07,06:08,class,East West,Heated Dynamic Flow,72.4,101,143,2,1,24,279,,,https://connect.garmin.com/app/activity/23502707226,
+2026-07-08-1,2026-07-08,06:16,class,East West,Hot Pilates Sculpt,65,130,186,4.1,2.3,136,465,,,https://connect.garmin.com/app/activity/23515423753,
+2026-07-10-1,2026-07-10,14:37,hike,Outdoors,Waimiha Mountaineering,93,93,118,0.5,,5,301,,,https://connect.garmin.com/app/activity/23563544898,
+2026-07-11-1,2026-07-11,07:49,hike,Outdoors,Waimiha Mountaineering,444.7,99,145,1.1,0.3,13,1522,,,https://connect.garmin.com/app/activity/23563548652,
+2026-07-12-1,2026-07-12,07:25,hike,Outdoors,Waimiha Mountaineering,146.5,96,126,0.6,,5,1440,,,https://connect.garmin.com/app/activity/23565141582,
+2026-07-13-1,2026-07-13,06:14,class,East West,Hot Pilates Sculpt,71.1,114,168,3,1.6,57,369,,,https://connect.garmin.com/app/activity/23574833177,
+2026-07-14-1,2026-07-14,06:10,class,East West,Heated Dynamic Flow,129,104,148,2.2,0.8,33,485,,,https://connect.garmin.com/app/activity/23586604689,
+2026-07-15-1,2026-07-15,06:14,class,East West,Hot Pilates Sculpt,72.1,117,164,2.9,2.5,89,410,,,https://connect.garmin.com/app/activity/23599480935,
+2026-07-16-1,2026-07-16,06:14,class,East West,Heated Power Yoga,60,107,148,2,,21,260,,,https://connect.garmin.com/app/activity/23611572919,
+2026-07-17-1,2026-07-17,06:08,class,East West,Heated Dynamic Flow,71.2,101,144,1.5,0.2,16,270,,,https://connect.garmin.com/app/activity/23623674016,
+2026-07-20-1,2026-07-20,06:15,class,East West,Hot Pilates Sculpt,63.5,116,166,2.8,1.3,58,356,,,https://connect.garmin.com/app/activity/23658510736,
+2026-07-21-1,2026-07-21,06:08,class,East West,Heated Dynamic Flow,70,99,136,1.1,,10,261,,,https://connect.garmin.com/app/activity/23669200429,
+2026-07-22-1,2026-07-22,06:15,class,East West,Hot Pilates Sculpt,332.2,96,168,3,2.1,80,1123,,,https://connect.garmin.com/app/activity/23684340857,
+2026-07-23-1,2026-07-23,06:13,class,East West,Heated Power Yoga,64.6,113,151,2.2,0.9,36,327,,,https://connect.garmin.com/app/activity/23695630314,
+2026-07-24-1,2026-07-24,06:07,class,East West,Heated Dynamic Flow,178.2,98,152,2.1,1,31,601,,,https://connect.garmin.com/app/activity/23708266976,
+2026-07-26-1,2026-07-26,06:34,hike,Outdoors,Auckland Mountaineering,670.2,90,134,0.5,,6,1972,,,https://connect.garmin.com/app/activity/23734399380,
+2026-07-27-1,2026-07-27,06:11,class,East West,Hot Pilates Sculpt,85.5,105,155,2,0.4,23,369,,,https://connect.garmin.com/app/activity/23743848206,
+2026-07-28-1,2026-07-28,06:14,class,East West,Heated Dynamic Flow,65.9,92,135,0.7,0.9,14,213,,,https://connect.garmin.com/app/activity/23754737022,
+2026-07-29-1,2026-07-29,06:10,class,East West,Hot Pilates Sculpt,92.9,97,153,2,0.2,23,629,,,https://connect.garmin.com/app/activity/23768769380,
+2026-07-30-1,2026-07-30,06:13,class,East West,Heated Power Yoga,91.9,89,147,1.1,0.3,13,983,,,https://connect.garmin.com/app/activity/23782800941,
+2026-07-31-1,2026-07-31,06:06,class,East West,Heated Dynamic Flow,70.8,95,143,1.2,,11,243,,,https://connect.garmin.com/app/activity/23792786690,
+2026-08-01-1,2026-08-01,09:18,hike,Outdoors,Auckland Hiking,203,93,129,1.2,,11,695,,,https://connect.garmin.com/app/activity/23806349625,
+2026-08-02-1,2026-08-02,09:13,hike,Outdoors,Auckland Mountaineering,260.2,89,122,0.7,,6,776,,,https://connect.garmin.com/app/activity/23818505073,
+2026-08-04-1,2026-08-04,06:03,class,East West,Heated Dynamic Flow,121.7,95,139,1.1,,8,390,,,https://connect.garmin.com/app/activity/23840813961,
+2026-08-05-1,2026-08-05,06:11,class,East West,Hot Pilates Sculpt,70.1,134,178,4.2,2.9,157,538,,,https://connect.garmin.com/app/activity/23853594489,
+2026-08-05-2,2026-08-05,07:22,run,Outdoors,Auckland Running,60.2,117,152,2.2,0.6,32,325,,,https://connect.garmin.com/app/activity/23854356759,
+2026-08-06-1,2026-08-06,06:11,class,East West,Heated Power Yoga,103.7,102,156,1.5,2,33,389,,,https://connect.garmin.com/app/activity/23867082307,
+2026-08-07-1,2026-08-07,06:10,class,East West,Heated Dynamic Flow,69.4,104,144,1.8,0.2,18,295,,,https://connect.garmin.com/app/activity/23879219720,
+2026-08-07-2,2026-08-07,16:32,hike,Outdoors,Auckland Mountaineering,102.9,95,123,0.7,,7,354,,,https://connect.garmin.com/app/activity/23883662128,
+2026-08-09-1,2026-08-09,10:59,hike,Outdoors,Auckland Mountaineering,121.1,91,117,0.4,,4,384,,,https://connect.garmin.com/app/activity/23905412476,
+2026-08-10-1,2026-08-10,06:11,class,East West,Hot Pilates Sculpt,68.9,110,162,2.6,2.3,67,356,,,https://connect.garmin.com/app/activity/23915913893,
+2026-08-13-1,2026-08-13,06:10,class,East West,Heated Power Yoga,69.1,108,152,2.4,1.6,41,314,,,https://connect.garmin.com/app/activity/23953957298,
+2026-08-14-1,2026-08-14,06:07,class,East West,Heated Dynamic Flow,97.4,102,146,2,0.8,23,385,,,https://connect.garmin.com/app/activity/23967025792,
+2026-08-15-1,2026-08-15,10:48,hike,Outdoors,Auckland Hiking,80.1,89,118,0.8,,6,264,,,https://connect.garmin.com/app/activity/23980192525,
+2026-08-17-1,2026-08-17,06:12,class,East West,Hot Pilates Sculpt,66.9,105,156,2.1,1.4,30,309,,,https://connect.garmin.com/app/activity/24002939287,
+2026-08-18-1,2026-08-18,06:10,class,East West,Heated Dynamic Flow,66.2,100,150,2,0.2,18,268,,,https://connect.garmin.com/app/activity/24014354924,
+2026-08-19-1,2026-08-19,06:11,class,East West,Hot Pilates Sculpt,204.4,110,158,3,2.2,71,859,,,https://connect.garmin.com/app/activity/24028727456,
+2026-08-20-1,2026-08-20,06:10,class,East West,Heated Power Yoga,66.9,113,154,2.9,1.9,56,352,,,https://connect.garmin.com/app/activity/24040731520,
+2026-08-21-1,2026-08-21,06:12,class,East West,Heated Dynamic Flow,69.5,111,148,2.3,0.8,32,339,,,https://connect.garmin.com/app/activity/24053216179,
+2026-08-24-1,2026-08-24,06:12,class,East West,Hot Pilates Sculpt,229.2,107,162,2.8,1.2,49,899,,,https://connect.garmin.com/app/activity/24090782562,
+2026-08-25-1,2026-08-25,06:12,class,East West,Heated Dynamic Flow,69,103,152,2,0.8,26,289,,,https://connect.garmin.com/app/activity/24101617334,
+2026-08-26-1,2026-08-26,06:16,class,East West,Hot Pilates Sculpt,87.3,115,164,2.4,1.2,45,451,,,https://connect.garmin.com/app/activity/24115212441,
+2026-08-31-1,2026-08-31,06:15,class,East West,Hot Pilates Sculpt,68.6,113,174,2.7,2.5,79,380,,,https://connect.garmin.com/app/activity/24176905100,
+2026-09-01-1,2026-09-01,06:08,class,East West,Heated Dynamic Flow,157.9,97,144,0.7,0.9,14,535,,,https://connect.garmin.com/app/activity/24189451807,
+2026-09-02-1,2026-09-02,06:15,class,East West,Hot Pilates Sculpt,65,125,170,3.2,1.8,73,423,,,https://connect.garmin.com/app/activity/24201856266,
+2026-09-05-1,2026-09-05,09:47,hike,Outdoors,Auckland Hiking,74.4,89,132,0.7,,6,238,,,https://connect.garmin.com/app/activity/24240235373,
+2026-09-16-1,2026-09-16,08:02,class,,Yoga,64.8,104,134,1.6,,12,268,,,https://connect.garmin.com/app/activity/24383399433,
+2026-09-17-1,2026-09-17,05:53,class,,Pilates,68,146,182,5,2.9,224,608,,,https://connect.garmin.com/app/activity/24394382174,
+2026-09-23-1,2026-09-23,06:13,class,East West,Hot Pilates Sculpt,66.5,127,175,3.4,2.6,102,453,,,https://connect.garmin.com/app/activity/24461014832,
+2026-09-24-1,2026-09-24,05:54,class,Sala,Reformer (first Sala class),60.8,103,145,1.1,,10,265,,,https://connect.garmin.com/app/activity/24473660217,
+2026-09-29-1,2026-09-29,05:58,class,Sala,Chroma Blue (Full Body),61.2,142,182,4.3,3.6,202,504,,,https://connect.garmin.com/app/activity/24532348195,
+2026-09-30-1,2026-09-30,05:58,class,Sala,Reformer Flow,62,96,167,0.6,1,14,224,,,https://connect.garmin.com/app/activity/24545278743,
+2026-10-01-1,2026-10-01,05:57,class,Sala,Reformer Flow,58.1,108,146,1.6,,14,271,,,https://connect.garmin.com/app/activity/24557943393,
+2026-10-05-1,2026-10-05,05:52,class,Sala,Reformer Power,62,106,145,2,,18,299,,,https://connect.garmin.com/app/activity/24606637811,
+2026-10-06-1,2026-10-06,05:55,class,Sala,Chroma Blue (Full Body),61.6,140,180,3.8,2.2,134,508,,,https://connect.garmin.com/app/activity/24617552633,
+2026-10-07-1,2026-10-07,06:11,class,Sala,Ashtanga,68,99,131,0.8,,8,262,,,https://connect.garmin.com/app/activity/24630865603,
+2026-10-08-1,2026-10-08,06:00,class,Sala,Reformer Flow,70.4,102,132,0.8,,8,288,,,https://connect.garmin.com/app/activity/24643714348,
+2026-10-12-1,2026-10-12,05:56,class,Sala,Reformer Power,62,99,144,0.7,0.6,12,258,,,https://connect.garmin.com/app/activity/24690013065,
+2026-10-13-1,2026-10-13,05:57,class,Sala,Reformer Power,60,100,142,1,0.1,11,398,,,https://connect.garmin.com/app/activity/24700846650,
+2026-10-14-1,2026-10-14,05:57,class,Sala,Reformer Flow,73.6,94,127,0.5,,4,264,,,https://connect.garmin.com/app/activity/24713309651,
+2026-10-15-1,2026-10-15,05:52,class,Sala,Reformer Flow,64.1,100,125,0.8,,7,251,,,https://connect.garmin.com/app/activity/24724923630,
+2026-10-16-1,2026-10-16,05:49,class,Sala,Reformer Power,67.3,106,149,2.1,1,26,316,,,https://connect.garmin.com/app/activity/24736998792,
+2026-10-19-1,2026-10-19,06:00,class,Sala,Reformer Power,61.2,99,139,1.3,0.3,12,268,,,https://connect.garmin.com/app/activity/24771692431,
+2026-10-20-1,2026-10-20,05:56,class,Sala,Reformer Power,63,92,136,0.8,,7,221,,,https://connect.garmin.com/app/activity/24782748844,
+2026-10-21-1,2026-10-21,05:55,class,Sala,Reformer Flow,72.1,104,147,1.5,0.2,13,320,,,https://connect.garmin.com/app/activity/24795132650,
+2026-10-22-1,2026-10-22,05:53,class,Sala,Reformer Flow,70,115,153,2.4,1.4,39,394,,,https://connect.garmin.com/app/activity/24806802284,
+2026-10-23-1,2026-10-23,05:53,class,Sala,Reformer Power,64.7,94,142,1.7,0.4,16,241,,,https://connect.garmin.com/app/activity/24817930601,
+2026-10-27-1,2026-10-27,05:54,class,Sala,Reformer Power,135.9,103,153,2.2,0.1,22,554,,,https://connect.garmin.com/app/activity/24861314088,2:16 on the watch for a 50-minute class: not stopped afterwards
+2026-10-28-1,2026-10-28,05:53,class,Sala,Reformer Flow,57.8,77,132,0.4,,3,119,,,https://connect.garmin.com/app/activity/24872465673,
+2026-10-29-1,2026-10-29,05:54,class,Sala,Chroma Yellow (Upper Body),62.5,146,192,4.5,3.7,218,553,,,https://connect.garmin.com/app/activity/24884628194,"Maximum 192 is a wrist reading, no chest strap. Not evidence against a maximum of 182"
+2026-10-30-1,2026-10-30,05:58,class,Sala,Reformer Power,56.5,111,144,2.1,0.1,21,301,,,https://connect.garmin.com/app/activity/24896131698,Sala also lists Open Gym at 06:40 and the infrared sauna at 07:20 that morning. Neither is on the watch
+2026-10-30-2,2026-10-30,06:40,strength,Sala,Open Gym,60,,,,,,,,,,From Sala's class history. Not on the watch
+2026-10-30-3,2026-10-30,07:20,sauna,Sala,Infrared sauna,40,,,,,,,,,,From Sala's class history. Not on the watch
 2026-10-31-1,2026-10-31,18:21,run,Outdoors,Auckland Running,18.1,82,94,0.2,,2,50,,,https://connect.garmin.com/app/activity/24911835235,0.15 km in 18 min: not a run
 2026-11-01-1,2026-11-01,08:47,run,Outdoors,Auckland Running,65.1,178,191,5,3.7,502,829,,,https://connect.garmin.com/app/activity/24921680604,"11.14 km road run. Wrist heart rate only, and it sat on his cadence (174 steps a minute against 178 bpm), so the heart rate, Training Effect and load are not real. Garmin's VO2max of 43.2 comes from this run"
-2026-11-03-1,2026-11-03,05:51,class,,Pilates,60.3,93,140,0.7,0.1,9,184,,,https://connect.garmin.com/app/activity/24942472839,
-2026-11-04-1,2026-11-04,05:52,class,,Pilates,58.4,104,138,1,,11,261,,,https://connect.garmin.com/app/activity/24954654622,
-2026-11-05-1,2026-11-05,05:54,class,,Pilates,60.2,107,141,1.4,,14,288,,,https://connect.garmin.com/app/activity/24966951474,
-2026-11-06-1,2026-11-06,05:50,class,,Pilates,62.9,106,136,1.4,,14,293,,,https://connect.garmin.com/app/activity/24978643890,
-2026-11-06-2,2026-11-06,07:08,other,,Sauna end,8.4,133,153,1.8,,20,75,,,https://connect.garmin.com/app/activity/24978644533,Sauna after the class
-2026-11-09-1,2026-11-09,05:49,class,,Pilates,65.1,91,122,0.5,,6,173,,,https://connect.garmin.com/app/activity/25012515599,
-2026-11-10-1,2026-11-10,05:49,class,,Pilates,64.5,102,141,1.9,,19,291,,,https://connect.garmin.com/app/activity/25022930767,
-2026-11-11-1,2026-11-11,05:49,class,,Pilates,87.7,105,137,1.6,,16,365,,,https://connect.garmin.com/app/activity/25034412356,
-2026-11-12-1,2026-11-12,05:52,class,,Pilates,62.8,107,153,2.1,,24,314,,,https://connect.garmin.com/app/activity/25046507801,
-2026-11-13-1,2026-11-13,06:08,class,,HIIT,52.2,147,183,4,3.4,236,489,,,https://connect.garmin.com/app/activity/25057169887,
-2026-11-13-2,2026-11-13,07:04,other,,Other,41.4,130,155,2.4,0.1,43,315,,,https://connect.garmin.com/app/activity/25057643772,Not named in Garmin. Straight after the Friday class: fits the sauna
-2026-11-18-1,2026-11-18,05:55,class,,Pilates,60.6,102,126,0.7,,8,264,,,https://connect.garmin.com/app/activity/25111333053,
-2026-11-19-1,2026-11-19,05:52,class,,Pilates,61.6,94,124,0.5,,6,237,,,https://connect.garmin.com/app/activity/25123152374,
-2026-11-20-1,2026-11-20,05:53,class,,Pilates,64.2,96,127,0.5,,5,237,,,https://connect.garmin.com/app/activity/25134067441,
-2026-11-20-2,2026-11-20,07:00,other,,Other,42.8,111,161,2,,22,223,,,https://connect.garmin.com/app/activity/25134068098,Not named in Garmin. Straight after the Friday class: fits the sauna
-2026-11-30-1,2026-11-30,11:03,strength,Sala,Guided lower body (Nicky),60.8,147,174,4.0,2.7,140,551,,,https://connect.garmin.com/app/activity/25240481211,"Circuit format: short rests, RDL and sit-up supersets"
-2026-11-30-2,2026-11-30,12:05,other,,Other,19.5,130,147,2.2,,22,152,,,https://connect.garmin.com/app/activity/25240547278,Not named in Garmin. Straight after the guided session
+2026-11-03-1,2026-11-03,05:51,class,Sala,Reformer Power,60.3,93,140,0.7,0.1,9,184,,,https://connect.garmin.com/app/activity/24942472839,
+2026-11-04-1,2026-11-04,05:52,class,Sala,Reformer Flow,58.4,104,138,1,,11,261,,,https://connect.garmin.com/app/activity/24954654622,
+2026-11-05-1,2026-11-05,05:54,class,Sala,Reformer Flow,60.2,107,141,1.4,,14,288,,,https://connect.garmin.com/app/activity/24966951474,
+2026-11-06-1,2026-11-06,05:50,class,Sala,Reformer Power,62.9,106,136,1.4,,14,293,,,https://connect.garmin.com/app/activity/24978643890,
+2026-11-06-2,2026-11-06,07:08,sauna,Sala,Infrared sauna,8.4,133,153,1.8,,20,75,,,https://connect.garmin.com/app/activity/24978644533,Sala booking at 07:20
+2026-11-09-1,2026-11-09,05:49,class,Sala,Reformer Power,65.1,91,122,0.5,,6,173,,,https://connect.garmin.com/app/activity/25012515599,
+2026-11-10-1,2026-11-10,05:49,class,Sala,Reformer Power,64.5,102,141,1.9,,19,291,,,https://connect.garmin.com/app/activity/25022930767,
+2026-11-11-1,2026-11-11,05:49,class,Sala,Reformer Flow,87.7,105,137,1.6,,16,365,,,https://connect.garmin.com/app/activity/25034412356,
+2026-11-12-1,2026-11-12,05:52,class,Sala,Reformer Flow,62.8,107,153,2.1,,24,314,,,https://connect.garmin.com/app/activity/25046507801,
+2026-11-13-1,2026-11-13,06:08,class,Sala,Chroma Red (Lower Body),52.2,147,183,4,3.4,236,489,,,https://connect.garmin.com/app/activity/25057169887,
+2026-11-13-2,2026-11-13,07:04,sauna,Sala,Infrared sauna,41.4,130,155,2.4,0.1,43,315,,,https://connect.garmin.com/app/activity/25057643772,Sala booking at 07:20
+2026-11-18-1,2026-11-18,05:55,class,Sala,Reformer Flow,60.6,102,126,0.7,,8,264,,,https://connect.garmin.com/app/activity/25111333053,
+2026-11-19-1,2026-11-19,05:52,class,Sala,Reformer Flow,61.6,94,124,0.5,,6,237,,,https://connect.garmin.com/app/activity/25123152374,
+2026-11-20-1,2026-11-20,05:53,class,Sala,Reformer Power,64.2,96,127,0.5,,5,237,,,https://connect.garmin.com/app/activity/25134067441,
+2026-11-20-2,2026-11-20,07:00,sauna,Sala,Infrared sauna,42.8,111,161,2,,22,223,,,https://connect.garmin.com/app/activity/25134068098,Sala booking at 07:20
+2026-11-30-1,2026-11-30,11:03,strength,Sala,Guided lower body (Nicky),60.8,147,174,4.0,2.7,140,551,,,https://connect.garmin.com/app/activity/25240481211,"Circuit format: short rests, RDL and sit-up supersets. Sala lists it as Posterior Strength semi-private personal training"
+2026-11-30-2,2026-11-30,12:05,sauna,Sala,Contrast therapy,19.5,130,147,2.2,,22,152,,,https://connect.garmin.com/app/activity/25240547278,Sala booking at 11:40
 2026-12-01-1,2026-12-01,05:43,strength,Sala,Solo form rehearsal,48,139,173,3.3,1.0,72,404,,,https://connect.garmin.com/app/activity/25247500652,"Heavier loads, longer rests"
 2026-12-02-1,2026-12-02,06:10,class,East West,Hot Pilates Sculpt,70.3,126,170,3.3,1.8,77,493,Really good,,https://connect.garmin.com/app/activity/25259514406,Recorded on the watch after all (the row first said no data). 5:26 at Garmin zone 4. Not sore the next morning
 2026-12-03-1,2026-12-03,05:47,strength,Sala,Full body + glutes (solo),74.1,132,161,2.9,0.4,55,510,5 out of 10,,https://connect.garmin.com/app/activity/25270651073,"Work 29:51, rest 44:14. Hip thrusts done fifth, not first. Chest strap worn"
