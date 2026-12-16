@@ -1,5 +1,5 @@
 id,type,item,due,status,notes
-1,report,Knee readings through Mon 21 Dec 2026,2026-12-21,open,0 on 15 Dec restarts the count. Zeros through 21 Dec take the filter off on Tue 22 Dec. The number after the second flare (13 or 14 Dec) was never given
+1,report,Knee readings through Mon 21 Dec 2026,2026-12-21,open,0 on 15 Dec restarts the count. 0 on 16 Dec. Zeros through 21 Dec take the filter off on Tue 22 Dec. The number after the second flare (13 or 14 Dec) was never given
 2,test,"Grip retest on the Checkup: before training, best of three per hand, and not before this date",2027-01-11,open,"10 Dec: left 52.3, right 53.7, a 2.6% gap. A gap above 10% restarts the left-hand carry progression"
 3,report,"How 18%, 18%, 17% goes from fresh on Fri 18 Dec: all three rounds inside 163–172, and whether he finishes able to do one more",2026-12-18,open,The 15 Dec session ran all three rounds after the lifts and ended empty
 4,report,Reps left in the tank on the last set of each exercise,,open,Not recorded for any session so far. Asked once after every session
