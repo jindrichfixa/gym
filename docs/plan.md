@@ -7,7 +7,8 @@ The weekly template is `data/plan.csv`. Current weights and the step that earns 
 - Every strength session starts with 5 minutes easy: bike under 100 W or a flat walk, finishing below 125 bpm.
 - He is away camping on 12–14 Dec and 19–26 Dec.
 - Extras if fresh and there is time: dead bug 2×10.
-- Wednesday is a rest morning from 17 Dec 2026. East West ended on 16 Dec, and the hot class there was a hard day by the watch, not a rest. From January he has unlimited Sala classes. A Chroma class is a hard interval session (Garmin load 134 to 236, maximum heart rate 180 and over, treadmill running): it takes the place of a 4×4, it is not added to the week, and it waits for the knee filter to come off.
+- Wednesday is the easy morning from 17 Dec 2026. East West ended on 16 Dec, and the hot class there was a hard day by the watch, not a rest. From the week of 28 Dec it is Reformer Flow after a night of 6 hours or more, otherwise sleep.
+- **The week from 28 Dec 2026, decided 16 Dec** when he asked for the plan that pushes his limits and offered two Chroma classes, two gym days and a recovery day as a suggestion. The structure stays: three lifting days, two 4×4s, one easy morning. Reasons: about 20 hard glute sets with 2–3 minute rests do not fit two 60-minute sessions (frequency itself does not matter when weekly sets are equal: Schoenfeld, Grgic & Krieger, *J Sports Sci* 2019); a Chroma class is hard by the watch (load 134 to 236) but unmeasured, has treadmill running, which set off the first knee flare, and its bench blocks load the upper body; no study compares a class of that kind with the 4×4. What changes instead is the dose: a fourth 4×4 round, effort at 1–2 reps left, the third goblet set, the split squat back from bodyweight, and the row and face pull moved to Tuesday so Friday fits. One class a week at most may replace Friday's 4×4 once running is cleared (`data/rules.csv`, Swaps).
 
 ## Why it is built this way
 
