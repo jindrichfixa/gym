@@ -10,7 +10,7 @@ Knee-considered work, such as avoiding the stairs, without blocking the treadmil
 - In: treadmill walking at any grade, the bike, hip thrusts, RDLs, pull-throughs, kickbacks, hip abduction, leg curls, carries.
 - Above 3 out of 10 during a set or round: switch the exercise or the machine. The session carries on.
 
-What it changes in the plan: the single-leg hip thrust stands in for the Bulgarian split squat on Monday, a barbell hip thrust goes first on Thursday, the goblet squat is held at two sets, and the Climb is off. `data/plan.csv` marks these in its `condition` column.
+What it changes in the plan: the single-leg hip thrust stands in for the Bulgarian split squat on Monday, a barbell hip thrust goes first on Thursday, and the Climb is off. (The goblet squat left the plan on 17 Dec 2026 for a different reason: his lower back.) `data/plan.csv` marks these in its `condition` column.
 
 ## History
 
@@ -22,7 +22,7 @@ What it changes in the plan: the single-leg hip thrust stands in for the Bulgari
 
 ## After a week at 0
 
-Graded knee loading goes back in on purpose, judged the morning after (Silbernagel et al., *Am J Sports Med* 2007): the third goblet set, the split squat from bodyweight, slow step-downs. Running stays out until then, and his legs were not used to impact in the first place. The reason is item 18 of `docs/blind-spots.md`: a parent of a toddler cannot avoid loaded descents, so the knees have to be prepared for them, not only protected.
+Graded knee loading goes back in on purpose, judged the morning after (Silbernagel et al., *Am J Sports Med* 2007): the split squat from bodyweight on Monday, then slow step-downs from the low side of the plyo box. Running stays out until then, and his legs were not used to impact in the first place. The reason is item 18 of `docs/blind-spots.md`: a parent of a toddler cannot avoid loaded descents, so the knees have to be prepared for them, not only protected.
 
 On descents while camping: the toddler walks or rides on his back, and he comes down slowly. Downhill walking loads the knee far more than level walking (Kuster et al., *Clin Biomech* 1995), and poles cut it by 12–25% (Schwameder et al., *J Sports Sci* 1999).
 
