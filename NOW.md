@@ -26,6 +26,8 @@ The next gym session is **Fri 18 Dec, 06:00, Sala open gym: the 4×4 from fresh,
    Expected last-2-minute heart rates: about 159, 167, 170. Target 163–172. He finishes feeling able to do one more. Backups: `docs/heart-rate.md`.
 2. Cable kickback: 3×12–15 per leg at 17.5 kg. Ankle strap, pulley at 1, left leg first.
 3. Standing cable hip abduction: 3×15–20 per leg at 7.5 kg. Ankle strap, pulley at 1.
+
+**Today only (18 Dec):** a fourth set per leg on the kickback and on the abduction, and the last set of each taken to failure. Two weeks off follow, so the extra fatigue costs nothing. This is not a plan change: from 28 Dec both are back to three sets. The watch workout still shows three per leg (his Chrome was not reachable at 04:50 to change it), so the fourth sets are done by hand.
 4. Seated cable row: 2×10 at 40 kg. V-handle, pulley low (try 4). Held. Stop at 10.
 5. Cable face pull: 2×15 at 15 kg. Double rope, pulley at face height (try 27). Held.
 
