@@ -160,3 +160,19 @@ date,session_id,exercise_id,set,side,type,weight_kg,reps,rir,duration_s,notes
 2026-12-17,2026-12-17-1,pallof_press,1,R,work,12.5,10,,,
 2026-12-17,2026-12-17-1,pallof_press,2,L,work,12.5,12,,,
 2026-12-17,2026-12-17-1,pallof_press,2,R,work,12.5,12,,,"10 and 12 per side at 12.5, so 15 kg next. Pulley number not reported"
+2026-12-18,2026-12-18-2,cable_kickback,1,a,work,17.5,15,,,"One leg. Legs alternate, set by set, as the watch workout runs them"
+2026-12-18,2026-12-18-2,cable_kickback,1,b,work,17.5,15,,,
+2026-12-18,2026-12-18-2,cable_kickback,2,a,work,17.5,15,,,
+2026-12-18,2026-12-18-2,cable_kickback,2,b,work,17.5,15,,,
+2026-12-18,2026-12-18-2,cable_kickback,3,a,work,17.5,15,,,
+2026-12-18,2026-12-18-2,cable_kickback,3,b,work,17.5,15,,,"Other leg. 3×15 on both legs at 17.5, so 20 kg next. The fourth set per leg planned for today is not in the recording"
+2026-12-18,2026-12-18-2,standing_cable_hip_abduction,1,a,work,7.5,20,,125,One leg. Garmin shows 2:05 for this set
+2026-12-18,2026-12-18-2,standing_cable_hip_abduction,1,b,work,7.5,15,,,
+2026-12-18,2026-12-18-2,standing_cable_hip_abduction,2,a,work,7.5,15,,,
+2026-12-18,2026-12-18-2,standing_cable_hip_abduction,2,b,work,7.5,15,,,
+2026-12-18,2026-12-18-2,standing_cable_hip_abduction,3,a,work,7.5,14,,,
+2026-12-18,2026-12-18-2,standing_cable_hip_abduction,3,b,work,7.5,14,,,"Other leg. His report: ""7.5 was plenty"". Stay at 7.5 kg until 3×20"
+2026-12-18,2026-12-18-2,seated_cable_row,1,,work,40,15,,,"Plan: 2×10 at 40, stop at 10"
+2026-12-18,2026-12-18-2,seated_cable_row,2,,work,45,15,,6,"Garmin shows 6 seconds for this set, so the 15 reps are the watch default, not a count. 45 kg entered against a held 40"
+2026-12-18,2026-12-18-2,cable_face_pull,1,,work,15,15,,,
+2026-12-18,2026-12-18-2,cable_face_pull,2,,work,20,20,,,"Plan: 2×15 at 15, held. 5 kg and 5 reps over"

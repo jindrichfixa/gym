@@ -11,16 +11,16 @@ Round-by-round results are in `data/intervals.csv`. How these settings were reac
 - **Effort check:** hard, and he finishes the session feeling able to do one more round, about equally tired after each (NTNU CERG exercise advice). The 11 and 15 Dec sessions both ended empty, which is too hard by that standard.
 - **Heart rate is not the whole story:** caffeine, stimulants, heat and short sleep raise it at the same effort.
 
-## Treadmill 4×4: current settings, from Tue 15 Dec 2026
+## Treadmill 4×4: current settings, from Tue 29 Dec 2026
 
 This is the one home for the grades and speeds. When they change, change them here and in the level 1 row of the backups table below.
 
 1. Treadmill on Quick Start, grade and speed set by hand. Not the Constant HR mode.
 2. Warm-up, 5 minutes: 3 minutes at 4.5 km/h and 5%, then raise the grade to 17% and walk 2 minutes at 3.0 km/h.
-3. Hard rounds: 4 minutes at 5.5 km/h, walked, hands off the rails. Grades: **18%, 18%, 17%.**
+3. Hard rounds: 4 minutes at 5.5 km/h, walked, hands off the rails. Grades: **18%, 18%, 17%, 16%.** On 18 Dec, from fresh, the first three gave 159, 170 and 172 in the last 2 minutes.
 4. Easy 3 minutes: 3.0 km/h at 17%.
 5. Last 2 minutes under 163 → add 1% of grade next round. Over 172, or nothing left → take off 1%. Never change settings during a round. Ceiling 20%.
-6. Three rounds. The fourth comes in once he is back from camping after 26 Dec.
+6. Four rounds from the week of 28 Dec. The fourth is the new one: it starts 1% under the third, and it is skipped if round 3 ends over 172 or leaves nothing.
 7. Cool down, 3 minutes at 0% and 4 km/h.
 8. One treadmill activity on the watch. He also exports the treadmill's own file, which holds speed and power.
 
@@ -30,7 +30,7 @@ This is the one home for the grades and speeds. When they change, change them he
 
 | Level | Session | Settings |
 |---|---|---|
-| 1. Full | 3 rounds of 4 minutes | 18%, 18%, 17% at 5.5 km/h, target 163–172 bpm |
+| 1. Full | 4 rounds of 4 minutes | 18%, 18%, 17%, 16% at 5.5 km/h, target 163–172 bpm |
 | 2. Reduced intervals | 3 rounds of 4 minutes, easier | 15% grade, 5.5 km/h, which gave 150–162 bpm on 8 Dec. If that is still too much: 2 rounds |
 | 3. Steady | 30 minutes of Zone 2 | 4.5 km/h, grade about 8%, 120–135 bpm |
 | 4. Short strength | 20 minutes, no glute work | Tuesday: farmer carries, left-hand suitcase carries, Pallof press 2×10 per side, dead bug 2×10, left ankle and neck mobility. Friday: the planned glute block on its own |

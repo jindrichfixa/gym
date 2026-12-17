@@ -8,3 +8,6 @@ date,session_id,round,grade_pct,speed_kmh,hr_last2_avg,hr_last2_peak,hr_after_ea
 2026-12-15,2026-12-15-2,1,18,5.5,164,170,138,275,after lifting,135,Power 4–5% above 11 Dec at the same grade: the other machine or a different weight entered
 2026-12-15,2026-12-15-2,2,18,5.5,173,177,139,270,after lifting,135,Over 172. By the rule this was the stop
 2026-12-15,2026-12-15-2,3,17,5.5,173,177,,259,after lifting,135,Two rounds were planned. He took the third. Nothing left at the end
+2026-12-18,2026-12-18-1,1,18,5.5,159,165,134,265,fresh,115,"Under 163: a cold first round, as predicted (159 expected)"
+2026-12-18,2026-12-18-1,2,18,5.5,170,175,137,266,fresh,115,"In target, peak 3 over"
+2026-12-18,2026-12-18-1,3,17,5.5,172,174,135,255,fresh,115,In target at the top edge. Heart rate fell to 135 in 3 minutes after each round

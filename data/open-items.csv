@@ -1,7 +1,7 @@
 id,type,item,due,status,notes
 1,report,Knee readings through Mon 21 Dec 2026,2026-12-21,open,0 on 15 Dec restarts the count. 0 on 16 Dec. Zeros through 21 Dec take the filter off on Tue 22 Dec. The number after the second flare (13 or 14 Dec) was never given
 2,test,"Grip retest on the Checkup: before training, best of three per hand, and not before this date",2027-01-11,open,"10 Dec: left 52.3, right 53.7, a 2.6% gap. A gap above 10% restarts the left-hand carry progression"
-3,report,"How 18%, 18%, 17% goes from fresh on Fri 18 Dec: all three rounds inside 163–172, and whether he finishes able to do one more",2026-12-18,open,The 15 Dec session ran all three rounds after the lifts and ended empty
+3,report,"How 18%, 18%, 17% goes from fresh on Fri 18 Dec: all three rounds inside 163–172, and whether he finishes able to do one more",2026-12-18,done,"18 Dec, from fresh: 159, 170, 172 in the last 2 minutes, peaks 165, 175, 174. Rounds 2 and 3 in target. Whether one more round was in him: asked, not yet answered"
 4,report,Reps left in the tank on the last set of each exercise,,open,Not recorded for any session so far. Asked once after every session
 5,measure,"Tape measurements: waist at the navel, hips and shoulders at the widest point, first thing in the morning. Monthly",,open,None taken yet. This is how the physique goal is scored. Goes in data/tape.csv
 6,report,"Whether the grip tests were best of three, and whether the 4 Dec one came before or after that morning's carries",,open,The 10 Dec test came after a 5-minute bike warm-up and before any lifting
@@ -20,3 +20,4 @@ id,type,item,due,status,notes
 19,plan,"Decide what Wednesday is from the week of 28 Dec: a rest morning (stated 16 Dec), or a Sala class taken in place of an interval day",2026-12-27,done,"Decided 16 Dec 2026: Reformer Flow after a night of 6 hours or more, otherwise sleep. East West ended on 16 Dec 2026. A Chroma class carries a Garmin load of 134 to 236 and treadmill running, so it replaces a 4×4 and waits for the knee filter to come off"
 20,report,"Whether the first two pull-through sets on 17 Dec were really at 15 kg, as Garmin shows, or at 35",,open,"If 35, that was 3×15 and the next weight is 40"
 21,admin,"Edit the Garmin workout ""Thursday - full body"": goblet squat out, single-leg hip thrust 3×12 per leg in, hip thrust at 105, Pallof at 15, pulldown 2×12 at 45, incline press at 32",2026-12-30,done,"Done 17 Dec. All five watch workouts built and sent to the watch; links in NOW.md"
+22,report,"Whether the fourth set per leg on kickback and abduction was done on 18 Dec (not in the recording), and whether the second row set at 45 kg was a real set",,open,"Garmin shows three sets per leg on both, and a 6-second row set"
