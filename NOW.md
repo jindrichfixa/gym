@@ -39,6 +39,14 @@ If the clock runs out, the face pull goes first, then the row. Afterwards he sen
 
 **First sessions back, week of 28 Dec:** hip thrust at 105 kg (two 20s + 5 a side), Pallof press at 15, single-leg hip thrust on Thursday, the fourth 4×4 round at lower grades. Lists and bookings are item 10 of `data/open-items.csv`.
 
-**On the watch:** the Garmin workout "Thursday - full body" (https://connect.garmin.com/app/workout/1794188427) is out of date: it still has the goblet squat, the hip thrust at 100 and the Pallof press at 12.5. To be edited before the next Thursday.
+**On the watch** (built 17 Dec, all sent to the vívoactive 6; sync the watch to load them):
+
+- Treadmill 4x4 - 18, 18, 17: https://connect.garmin.com/app/workout/1795929094
+- Friday - glutes after 4x4: https://connect.garmin.com/app/workout/1795929058
+- Monday - glutes and hamstrings: https://connect.garmin.com/app/workout/1795929563 (slot 3 is the single-leg hip thrust while the knee filter is on)
+- Tuesday - carries, row, face pull: https://connect.garmin.com/app/workout/1795929565 (run the 4×4 workout first)
+- Thursday - full body: https://connect.garmin.com/app/workout/1794188427
+
+When a weight or a grade changes, the workout changes in the same pass. A four-round 4×4 for the week of 28 Dec is built once Friday's grades are in.
 
 **Admin due:** the Sala Christmas pause request was due Sat 12 Dec and is not confirmed as sent. Everything else still open is in `data/open-items.csv`.
