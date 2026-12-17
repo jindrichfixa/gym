@@ -51,3 +51,7 @@ date,exercise_id,top_weight_kg,reps_at_top,work_sets,total_reps,volume_kg,longes
 2026-12-17,incline_db_press,32,16,2,31,932,
 2026-12-17,kneeling_cable_pulldown,45,12,2,27,1140,
 2026-12-17,pallof_press,12.5,10L/10R/12L/12R,4,44,550,
+2026-12-18,cable_face_pull,20,20,2,35,625,
+2026-12-18,cable_kickback,17.5,15/15/15/15/15/15,6,90,1575,
+2026-12-18,seated_cable_row,45,15,2,30,1275,6
+2026-12-18,standing_cable_hip_abduction,7.5,20/15/15/15/14/14,6,93,697.5,125
