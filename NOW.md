@@ -1,16 +1,16 @@
 # Now: next session Mon 28 Dec 2026
 
-Rewritten after every session and every plan change. It holds only what is true today: the next session, the state of the week, the knee filter, the next few days. Everything else is in the files `CLAUDE.md` maps. Last updated: Fri 18 Dec 2026, after that day's session.
+Rewritten after every session and every plan change. It holds only what is true today: the next session, the state of the week, the knee filter, the next few days. Everything else is in the files `CLAUDE.md` maps. Last updated: Fri 18 Dec 2026, after that day's session and his lock of the row and face pull.
 
 The next gym session is **Mon 28 Dec: glutes and hamstrings.** Not booked yet, and 28 Dec is a public holiday (Boxing Day observed): Sala's hours and the bookings for that week are item 10 of `data/open-items.csv`. Before it: camping, Sat 19 to Sat 26 Dec, no gym.
 
-**Where things stand after Fri 18 Dec.** The 4×4 from fresh at 18%, 18%, 17% gave 159, 170 and 172 in the last 2 minutes, with heart rate back to about 135 within 3 minutes each time: the best one so far, and four rounds are next. Kickback 3×15 per leg at 17.5 kg: 20 next. Abduction stayed at 7.5 ("plenty"). The fourth set per leg planned as a one-off is not in the recording. The row went to 15 reps and the face pull to 20 reps at 20 kg, both over held loads. 79 minutes from 05:50 to about 07:09. Detail: `log/2026/2026-12-18.md`. Thursday 17 Dec: hip thrust 3×12 at 100 kg with nothing left, 105 next.
+**Where things stand after Fri 18 Dec.** The 4×4 from fresh at 18%, 18%, 17% gave 159, 170 and 172 in the last 2 minutes, with heart rate back to about 135 within 3 minutes each time: the best one so far, and four rounds are next. Kickback 3×15 per leg at 17.5 kg: 20 next. Abduction stayed at 7.5 ("plenty"). The fourth set per leg planned as a one-off is not in the recording. The row went to 15 reps and the face pull to 20 reps at 20 kg; he then locked the row at 45 and the face pull at 20, the old held loads being too easy. 79 minutes from 05:50 to about 07:09. Detail: `log/2026/2026-12-18.md`. Thursday 17 Dec: hip thrust 3×12 at 100 kg with nothing left, 105 next.
 
 **Recovery, read from Garmin on 16 Dec.** December's nights average 5.2 hours (8 of 16 under 5), and the nights before an early start 4.7. Resting heart rate is 60, against 49–50 in his best months. The 7-day HRV is 38, the bottom of his band (38–53). Body Battery on waking averages 39. Weekly load is 340–490 against 70–180 in October. Wednesday's hot class was a hard day (load 118), not a rest. Stated once on 16 Dec: lights out by 21:00 before an early start; after a night under 5 hours the lifts stay and the 4×4 drops to its reduced level, his call. Day by day: `data/recovery.csv`. Morning weight averages 74.7 kg in December (72.4 in October) and the tape has not been taken.
 
 **Knee filter, on since 5 Dec, count restarted on 15 Dec.** 0 on 15 Dec and 0 on 16 Dec. No number given for 17 or 18 Dec. The week at 0 runs through Mon 21 Dec, so the earliest day off is Tue 22 Dec, during the break. Until then: no stairs, no running or jogging, no jumping, no loaded deep knee bends. Treadmill walking at any grade and the bike stay in. After the break, graded knee loading goes back in (`docs/knee.md`). Readings: `data/knee.csv`.
 
-**Priority, confirmed 6 Dec.** The physique goal in `docs/profile.md` comes first and longevity second. Glute and hip work is progressed. Upper-body loads are held: two sets, at the loads in `data/exercises.csv` (pulldown 45×12 and incline press 16 kg per hand since 17 Dec).
+**Priority, confirmed 6 Dec.** The physique goal in `docs/profile.md` comes first and longevity second. Glute and hip work is progressed. Upper-body loads are held at the values he locked on 17 and 18 Dec, his mid-effort: pulldown 45×12, incline press 16 kg per hand ×12, seated row 45×12, face pull 20×20. Two sets each. They do not move from here.
 
 **Monday's session,** glutes and hamstrings. Effort: 2 reps left on every strength set. First morning back after ten days: the first hip thrust set decides whether 105 is on.
 
@@ -26,7 +26,7 @@ The next gym session is **Mon 28 Dec: glutes and hamstrings.** Not booked yet, a
 
 **The break, Sat 19 to Sat 26 Dec:** camping at Shakespear Regional Park. On descents the toddler walks or rides on the back, and he comes down slowly. Hill intervals count only at full dose (`docs/heart-rate.md`).
 
-**The week from 28 Dec, decided 16 Dec:** Mon glutes and hamstrings, Tue 4×4 with four rounds (18%, 18%, 17%, 16%) then carries, row and face pull, Wed Reformer Flow after a night of 6 hours or more (otherwise sleep), Thu full body with the hip thrust first at 105 kg, Pallof press at 15, Fri 4×4 with four rounds then kickbacks at 20 kg and abduction. A Chroma Red class may stand in for either 4×4 as a change of scenery, and counts when the watch shows 8 minutes or more at or above 163 bpm with the chest strap on (`docs/plan.md`, Swaps in `data/rules.csv`).
+**The week from 28 Dec, decided 16 Dec:** Mon glutes and hamstrings, Tue 4×4 with four rounds (18%, 18%, 17%, 16%) then carries, row 2×12 at 45 and face pull 2×20 at 20, Wed Reformer Flow after a night of 6 hours or more (otherwise sleep), Thu full body with the hip thrust first at 105 kg, Pallof press at 15, Fri 4×4 with four rounds then kickbacks at 20 kg and abduction. A Chroma Red class may stand in for either 4×4 as a change of scenery, and counts when the watch shows 8 minutes or more at or above 163 bpm with the chest strap on (`docs/plan.md`, Swaps in `data/rules.csv`).
 
 **On the watch** (all sent to the vívoactive 6; sync the watch to load them):
 
