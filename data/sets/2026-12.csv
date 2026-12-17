@@ -146,7 +146,7 @@ date,session_id,exercise_id,set,side,type,weight_kg,reps,rir,duration_s,notes
 2026-12-17,2026-12-17-1,barbell_hip_thrust,2,,warmup,75,3,,,Warm-up
 2026-12-17,2026-12-17-1,barbell_hip_thrust,3,,work,100,12,,,First set at 100 kg. Rest before it: 1:23
 2026-12-17,2026-12-17-1,barbell_hip_thrust,4,,work,100,12,,,Rest before it: 3:05
-2026-12-17,2026-12-17-1,barbell_hip_thrust,5,,work,100,12,,,"Rest before it: 3:17. 3×12 at 100 kg at the first attempt, so 105 kg next"
+2026-12-17,2026-12-17-1,barbell_hip_thrust,5,,work,100,12,0,,"Rest before it: 3:17. 3×12 at 100 kg at the first attempt, so 105 kg next. His report: that was the limit, no extra rep in him"
 2026-12-17,2026-12-17-1,goblet_box_squat,1,,work,30,12,,,
 2026-12-17,2026-12-17-1,goblet_box_squat,2,,work,30,12,,,It made his lower back sore (reported 06:35). Last time in the plan
 2026-12-17,2026-12-17-1,cable_pull_through,1,,work,15,15,,,Garmin shows 15 kg. The plan was 35. Not confirmed whether 15 is right
