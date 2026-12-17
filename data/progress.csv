@@ -45,3 +45,9 @@ date,exercise_id,top_weight_kg,reps_at_top,work_sets,total_reps,volume_kg,longes
 2026-12-15,barbell_rdl,40,10/10,3,30,1150,
 2026-12-15,standing_cable_hip_abduction,7.5,15/15/16/16/15/16,6,93,697.5,
 2026-12-15,treadmill_4x4,,,3,,,240
+2026-12-17,barbell_hip_thrust,100,12/12/12,3,36,3600,
+2026-12-17,cable_pull_through,35,15,3,45,975,
+2026-12-17,goblet_box_squat,30,12/12,2,24,720,
+2026-12-17,incline_db_press,32,16,2,31,932,
+2026-12-17,kneeling_cable_pulldown,45,12,2,27,1140,
+2026-12-17,pallof_press,12.5,10L/10R/12L/12R,4,44,550,
