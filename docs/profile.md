@@ -14,7 +14,7 @@ Wider context about his life is in `docs/about-me.md`.
 1. **The physique goal comes first** (stated 1 Dec 2026, confirmed as the top priority on 6 Dec 2026). Written here as the shape the training aims for and the rules that follow:
    - **More glute and hip, in size and in width.** Glutes and hamstrings get most of the work and are progressed. Hip abduction is there for width.
    - **A narrow waist.** Core work is stability only.
-   - **An upper body that does not grow.** Shoulders, lats, traps and chest are held at the 4 Dec loads and never progressed.
+   - **An upper body that does not grow.** Shoulders, lats, traps and chest are held and never progressed. The loads are the 4 Dec ones, except the pulldown (45 kg) and the incline press (16 kg per hand), which he locked at their 17 Dec values.
 
    Glute work is a means to this shape, not a goal of its own. Where this goal and longevity pull in different directions, this goal wins. Training builds muscle where it is loaded. It does not move fat or change bone widths. Progress is scored by tape: waist, hips, shoulders (`data/tape.csv`).
 2. **Longevity:** stay healthy and active for as long as possible. The two gaps found in Sep 2026 were cardio fitness (VO2max) and heavy, progressive strength work. The cardio stays in full. Heavy, progressive strength now applies to the lower body only.
