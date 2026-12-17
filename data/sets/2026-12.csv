@@ -141,3 +141,22 @@ date,session_id,exercise_id,set,side,type,weight_kg,reps,rir,duration_s,notes
 2026-12-15,2026-12-15-2,treadmill_4x4,1,,work,,,,240,"18% grade, 5.5 km/h, walked, after the lifts. HR in the last 2 min: average 164, peak 170. 138 after the 3 easy minutes"
 2026-12-15,2026-12-15-2,treadmill_4x4,2,,work,,,,240,"18% grade. HR in the last 2 min: average 173, peak 177. 139 after the 3 easy minutes"
 2026-12-15,2026-12-15-2,treadmill_4x4,3,,work,,,,240,"17% grade. HR in the last 2 min: average 173, peak 177. Nothing left at the end. Planned as two rounds; rounds 2 and 3 one beat over the 172 ceiling"
+2026-12-17,2026-12-17-1,bike_warmup,1,,warmup,,,,324,Warm-up. Garmin 5:24. No machine file
+2026-12-17,2026-12-17-1,barbell_hip_thrust,1,,warmup,55,8,,,Warm-up
+2026-12-17,2026-12-17-1,barbell_hip_thrust,2,,warmup,75,3,,,Warm-up
+2026-12-17,2026-12-17-1,barbell_hip_thrust,3,,work,100,12,,,First set at 100 kg. Rest before it: 1:23
+2026-12-17,2026-12-17-1,barbell_hip_thrust,4,,work,100,12,,,Rest before it: 3:05
+2026-12-17,2026-12-17-1,barbell_hip_thrust,5,,work,100,12,,,"Rest before it: 3:17. 3×12 at 100 kg at the first attempt, so 105 kg next"
+2026-12-17,2026-12-17-1,goblet_box_squat,1,,work,30,12,,,
+2026-12-17,2026-12-17-1,goblet_box_squat,2,,work,30,12,,,It made his lower back sore (reported 06:35). Last time in the plan
+2026-12-17,2026-12-17-1,cable_pull_through,1,,work,15,15,,,Garmin shows 15 kg. The plan was 35. Not confirmed whether 15 is right
+2026-12-17,2026-12-17-1,cable_pull_through,2,,work,15,15,,,Garmin shows 15 kg
+2026-12-17,2026-12-17-1,cable_pull_through,3,,work,35,15,,,"One set at 35 kg for 15. 3×15 at 35 not yet done, so 35 stays"
+2026-12-17,2026-12-17-1,kneeling_cable_pulldown,1,,work,40,15,,,Held lift. The plan was 10 reps
+2026-12-17,2026-12-17-1,kneeling_cable_pulldown,2,,work,45,12,,,Held lift taken up to 45 kg. The plan was 40 for 10
+2026-12-17,2026-12-17-1,incline_db_press,1,,work,28,15,,,14 kg per hand. Held lift. The plan was 10 reps
+2026-12-17,2026-12-17-1,incline_db_press,2,,work,32,16,,,16 kg per hand. Held lift taken up a pair and to 16 reps
+2026-12-17,2026-12-17-1,pallof_press,1,L,work,12.5,10,,,First at 12.5 kg
+2026-12-17,2026-12-17-1,pallof_press,1,R,work,12.5,10,,,
+2026-12-17,2026-12-17-1,pallof_press,2,L,work,12.5,12,,,
+2026-12-17,2026-12-17-1,pallof_press,2,R,work,12.5,12,,,"10 and 12 per side at 12.5, so 15 kg next. Pulley number not reported"
