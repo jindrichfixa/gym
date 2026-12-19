@@ -1,6 +1,6 @@
 # Now: next session Mon 28 Dec 2026
 
-Rewritten after every session and every plan change. It holds only what is true today: the next session, the state of the week, the knee filter, the next few days. Everything else is in the files `CLAUDE.md` maps. Last updated: Fri 18 Dec 2026, after that day's session and his lock of the row and face pull.
+Rewritten after every session and every plan change. It holds only what is true today: the next session, the state of the week, the knee filter, the next few days. Everything else is in the files `CLAUDE.md` maps. Last updated: Sat 19 Dec 2026, after his correction on upper-body loads (Sat 19 Dec).
 
 The next gym session is **Mon 28 Dec: glutes and hamstrings.** Not booked yet, and 28 Dec is a public holiday (Boxing Day observed): Sala's hours and the bookings for that week are item 10 of `data/open-items.csv`. Before it: camping, Sat 19 to Sat 26 Dec, no gym.
 
@@ -10,7 +10,7 @@ The next gym session is **Mon 28 Dec: glutes and hamstrings.** Not booked yet, a
 
 **Knee filter, on since 5 Dec, count restarted on 15 Dec.** 0 on 15 Dec and 0 on 16 Dec. No number given for 17 or 18 Dec. The week at 0 runs through Mon 21 Dec, so the earliest day off is Tue 22 Dec, during the break. Until then: no stairs, no running or jogging, no jumping, no loaded deep knee bends. Treadmill walking at any grade and the bike stay in. After the break, graded knee loading goes back in (`docs/knee.md`). Readings: `data/knee.csv`.
 
-**Priority, confirmed 6 Dec.** The physique goal in `docs/profile.md` comes first and longevity second. Glute and hip work is progressed. Upper-body loads are held at the values he locked on 17 and 18 Dec, his mid-effort: pulldown 45×12, incline press 16 kg per hand ×12, seated row 45×12, face pull 20×20. Two sets each. They do not move from here.
+**Priority, confirmed 6 Dec, corrected 19 Dec.** The physique goal in `docs/profile.md` comes first and longevity second. Glute and hip work gets the volume. The upper body is kept small by exercise choice and two sets per lift, not by light weights: its loads progress like everything else (his correction, 19 Dec). Starting points: pulldown 45, incline press 16 kg per hand, seated row 45, face pull 20. Two sets at the top of the range earns the next step. The shoulder tape is the check, and it has not been taken yet.
 
 **Monday's session,** glutes and hamstrings. Effort: 2 reps left on every strength set. First morning back after ten days: the first hip thrust set decides whether 105 is on.
 
@@ -26,7 +26,7 @@ The next gym session is **Mon 28 Dec: glutes and hamstrings.** Not booked yet, a
 
 **The break, Sat 19 to Sat 26 Dec:** camping at Shakespear Regional Park. On descents the toddler walks or rides on the back, and he comes down slowly. Hill intervals count only at full dose (`docs/heart-rate.md`).
 
-**The week from 28 Dec, decided 16 Dec:** Mon glutes and hamstrings, Tue 4×4 with four rounds (18%, 18%, 17%, 16%) then carries, row 2×12 at 45 and face pull 2×20 at 20, Wed Reformer Flow after a night of 6 hours or more (otherwise sleep), Thu full body with the hip thrust first at 105 kg, Pallof press at 15, Fri 4×4 with four rounds then kickbacks at 20 kg and abduction. A Chroma Red class may stand in for either 4×4 as a change of scenery, and counts when the watch shows 8 minutes or more at or above 163 bpm with the chest strap on (`docs/plan.md`, Swaps in `data/rules.csv`).
+**The week from 28 Dec, decided 16 Dec:** Mon glutes and hamstrings, Tue 4×4 with four rounds (18%, 18%, 17%, 16%) then carries, row 2×10–12 at 45 and face pull 2×15–20 at 20, Wed Reformer Flow after a night of 6 hours or more (otherwise sleep), Thu full body with the hip thrust first at 105 kg, Pallof press at 15, Fri 4×4 with four rounds then kickbacks at 20 kg and abduction. A Chroma Red class may stand in for either 4×4 as a change of scenery, and counts when the watch shows 8 minutes or more at or above 163 bpm with the chest strap on (`docs/plan.md`, Swaps in `data/rules.csv`).
 
 **On the watch** (all sent to the vívoactive 6; sync the watch to load them):
 
