@@ -26,4 +26,33 @@ Graded knee loading goes back in on purpose, judged the morning after (Silbernag
 
 On descents while camping: the toddler walks or rides on his back, and he comes down slowly. Downhill walking loads the knee far more than level walking (Kuster et al., *Clin Biomech* 1995), and poles cut it by 12–25% (Schwameder et al., *J Sports Sci* 1999).
 
+## Loaded descents: the build-up (set 29 Dec 2026)
+
+His words, 29 Dec: "stepping down the hill with any load flares knee, we need to work on that. Making sure to build up slowly so that does not happen." It serves hunting and carrying his toddler, and it is second to the physique goal: it takes no sets from the glute work.
+
+**The rule for moving on.** Two sessions running with the knees at 0 during the work and 0 the next morning: next stage. A 1 the next morning: stay. A 2 or more: back one stage for a week. One change at a time, height or load, never both. Nothing starts until the knees have read 0 for a week.
+
+**In the gym, Monday, after the split squat. Slow step-down, 3 seconds down, 2×8 per leg.**
+
+| Stage | Step | Load |
+|---|---|---|
+| 1 | Low, about 10–15 cm (two bumper plates) | Bodyweight |
+| 2 | About 20–25 cm (three or four plates) | Bodyweight |
+| 3 | About 20–25 cm | 10 kg dumbbell held at the chest, then 14, then 18 |
+| 4 | About 20–25 cm | His usual pack weight, worn as a pack |
+
+**Outside, one walk a week, 60–90 minutes at 120–135 bpm.** The load is water, so it can be poured out at the top.
+
+| Stage | Up | Down |
+|---|---|---|
+| A | 10 kg | Empty pack, poles, slow |
+| B | 12.5 kg, then +2.5 kg a fortnight | 5 kg, poles |
+| C | As B | +2.5 kg a fortnight, poles |
+| D | Hunting pack weight | The same weight, poles |
+| E | Hunting pack weight | The same, without poles on easy ground |
+
+Stage A can start now, filter or not: uphill walking has never set the knees off, and the descent is unloaded with poles. The treadmill 4×4 is the same thing without the descent. Carrying training works best when the carrying itself is practised at least weekly on top of strength and cardio (Knapik et al., *J Strength Cond Res* 2012). Downhill walking loads the knee far more than level walking (Kuster et al., *Clin Biomech* 1995), and poles cut it by 12–25% (Schwameder et al., *J Sports Sci* 1999).
+
+Not known yet: what his pack weighs on a normal hunt, when the next trip is, and what low step Sala has.
+
 This is a reading of the training log, not a diagnosis.

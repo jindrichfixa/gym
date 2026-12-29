@@ -1,6 +1,6 @@
 # Now: next session Mon 28 Dec 2026
 
-Rewritten after every session and every plan change. It holds only what is true today: the next session, the state of the week, the knee filter, the next few days. Everything else is in the files `CLAUDE.md` maps. Last updated: Sat 19 Dec 2026, after his correction on upper-body loads (Sat 19 Dec).
+Rewritten after every session and every plan change. It holds only what is true today: the next session, the state of the week, the knee filter, the next few days. Everything else is in the files `CLAUDE.md` maps. Last updated: Tue 29 Dec 2026, after the loaded-descent build-up went in. The session list below is still the one written for Mon 28 Dec.
 
 The next gym session is **Mon 28 Dec: glutes and hamstrings.** Not booked yet, and 28 Dec is a public holiday (Boxing Day observed): Sala's hours and the bookings for that week are item 10 of `data/open-items.csv`. Before it: camping, Sat 19 to Sat 26 Dec, no gym.
 
@@ -27,6 +27,8 @@ The next gym session is **Mon 28 Dec: glutes and hamstrings.** Not booked yet, a
 **The break, Sat 19 to Sat 26 Dec:** camping at Shakespear Regional Park. On descents the toddler walks or rides on the back, and he comes down slowly. Hill intervals count only at full dose (`docs/heart-rate.md`).
 
 **The week from 28 Dec, decided 16 Dec:** Mon glutes and hamstrings, Tue 4×4 with four rounds (18%, 18%, 17%, 16%) then carries, row 2×10–12 at 45 and face pull 2×15–20 at 20, Wed Reformer Flow after a night of 6 hours or more (otherwise sleep), Thu full body with the hip thrust first at 105 kg, Pallof press at 15, Fri 4×4 with four rounds then kickbacks at 20 kg and abduction. A Chroma Red class may stand in for either 4×4 as a change of scenery, and counts when the watch shows 8 minutes or more at or above 163 bpm with the chest strap on (`docs/plan.md`, Swaps in `data/rules.csv`).
+
+**Loaded descents, set 29 Dec.** He hunts, and coming down a hill with any load flares his knees. The build-up is in `docs/knee.md`: slow step-downs on Monday once the knees have read 0 for a week (stage 1: low step, bodyweight, 2×8 per leg, 3 seconds down), and one loaded hill walk a week that can start now (stage A: 10 kg up, carried as water and poured out at the top, down empty with poles). Two clean sessions move a stage. The suitcase carry is on both hands from now, with the farmer carry at two rounds. All of it is second to the physique goal. No knee number since 16 Dec and nothing logged since 18 Dec.
 
 **On the watch** (all sent to the vívoactive 6; sync the watch to load them):
 
