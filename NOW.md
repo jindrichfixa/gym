@@ -1,6 +1,6 @@
 # Now: next session Mon 28 Dec 2026
 
-Rewritten after every session and every plan change. It holds only what is true today: the next session, the state of the week, the knee filter, the next few days. Everything else is in the files `CLAUDE.md` maps. Last updated: Tue 29 Dec 2026, after the loaded-descent build-up went in. The session list below is still the one written for Mon 28 Dec.
+Rewritten after every session and every plan change. It holds only what is true today: the next session, the state of the week, the knee filter, the next few days. Everything else is in the files `CLAUDE.md` maps. Last updated: Wed 30 Dec 2026, after his hunting details and a knee reading. The session list below is still the one written for Mon 28 Dec.
 
 The next gym session is **Mon 28 Dec: glutes and hamstrings.** Not booked yet, and 28 Dec is a public holiday (Boxing Day observed): Sala's hours and the bookings for that week are item 10 of `data/open-items.csv`. Before it: camping, Sat 19 to Sat 26 Dec, no gym.
 
@@ -8,7 +8,7 @@ The next gym session is **Mon 28 Dec: glutes and hamstrings.** Not booked yet, a
 
 **Recovery, read from Garmin on 16 Dec.** December's nights average 5.2 hours (8 of 16 under 5), and the nights before an early start 4.7. Resting heart rate is 60, against 49–50 in his best months. The 7-day HRV is 38, the bottom of his band (38–53). Body Battery on waking averages 39. Weekly load is 340–490 against 70–180 in October. Wednesday's hot class was a hard day (load 118), not a rest. Stated once on 16 Dec: lights out by 21:00 before an early start; after a night under 5 hours the lifts stay and the 4×4 drops to its reduced level, his call. Day by day: `data/recovery.csv`. Morning weight averages 74.7 kg in December (72.4 in October) and the tape has not been taken.
 
-**Knee filter, on since 5 Dec, count restarted on 15 Dec.** 0 on 15 Dec and 0 on 16 Dec. No number given for 17 or 18 Dec. The week at 0 runs through Mon 21 Dec, so the earliest day off is Tue 22 Dec, during the break. Until then: no stairs, no running or jogging, no jumping, no loaded deep knee bends. Treadmill walking at any grade and the bike stay in. After the break, graded knee loading goes back in (`docs/knee.md`). Readings: `data/knee.csv`.
+**Knee filter, on since 5 Dec, count restarted on 30 Dec.** 0 on 30 Dec, at rest ("not under load"). No numbers for 17 to 29 Dec, the camping descents included, so the earlier count cannot be closed. Zeros through Tue 5 Jan take the filter off on Wed 6 Jan. Until then: no stairs, no running or jogging, no jumping, no loaded deep knee bends. Treadmill walking at any grade and the bike stay in. The bodyweight step-down, stage 1, starts Mon 4 Jan if daily life stays at 0 (`docs/knee.md`). Readings: `data/knee.csv`.
 
 **Priority, confirmed 6 Dec, corrected 19 Dec.** The physique goal in `docs/profile.md` comes first and longevity second. Glute and hip work gets the volume. The upper body is kept small by exercise choice and two sets per lift, not by light weights: its loads progress like everything else (his correction, 19 Dec). Starting points: pulldown 45, incline press 16 kg per hand, seated row 45, face pull 20. Two sets at the top of the range earns the next step. The shoulder tape is the check, and it has not been taken yet.
 

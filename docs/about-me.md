@@ -53,7 +53,7 @@ These do not appear in the training log and still land on the same body.
 
 - **A toddler.** He carries him, including downhill and down stairs. That set off his knees on the camping trip of 12 to 14 Dec 2026.
 - **Camping** with family, several days at a time.
-- **Shooting and hunting** in New Zealand. A reading of the facts: a hunting trip means hill walking with a load, descents included, so it is worth asking about before and after one.
+- **Shooting and hunting** in New Zealand: day trips from a drive-in camp in North Island bush, stalking sika, Tikka T3x rifle (stated 30 Dec 2026). Coming down a hill with any load flares his knees; the build-up for that is in `docs/knee.md`. Ask about a trip before and after one.
 - **Office work.** A reading of the facts: his working day is spent at a desk and a screen.
 
 ## Kit
