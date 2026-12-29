@@ -53,6 +53,10 @@ His words, 29 Dec: "stepping down the hill with any load flares knee, we need to
 
 Stage A can start now, filter or not: uphill walking has never set the knees off, and the descent is unloaded with poles. The treadmill 4×4 is the same thing without the descent. Carrying training works best when the carrying itself is practised at least weekly on top of strength and cardio (Knapik et al., *J Strength Cond Res* 2012). Downhill walking loads the knee far more than level walking (Kuster et al., *Clin Biomech* 1995), and poles cut it by 12–25% (Schwameder et al., *J Sports Sci* 1999).
 
-Not known yet: what his pack weighs on a normal hunt, when the next trip is, and what low step Sala has.
+**What the hunting is (his words, 30 Dec 2026):** day trips from a drive-in camp in North Island bush, stalking sika, with a Tikka T3x. No trip date set. So the walk in is light and slow, off-track and steep, and the heavy part is the walk out with an animal. Estimates, not his numbers: rifle and day pack about 10–12 kg going in; a boned-out sika adds roughly 15–25 kg, so the walk out is about 25–35 kg, downhill as often as not. That makes the carry-out the target for stages D and 4, not the day pack: **about 30 kg down a hill with poles**. At 2.5 kg a fortnight from 5 kg, stage C alone takes about five months, so the ladder runs to mid-2027. Until then a carry-out is split into two trips or shared.
+
+**The step-down may start before the split squat.** A bodyweight step-down from 10–15 cm loads the knee less than walking down stairs, which he does every day. Stage 1 starts on Mon 4 Jan 2027 if the knees stay at 0 in daily life until then. The loaded split squat waits for the full week at 0.
+
+Not known yet: his real pack and carry-out weights, and what low step Sala has.
 
 This is a reading of the training log, not a diagnosis.
