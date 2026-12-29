@@ -8,7 +8,7 @@ id,type,item,due,status,notes
 7,report,"Labels and photos still missing: dumbbells above 30 kg, kettlebell weights, bar end caps, one chrome tower, the long padded block",,open,See the to_confirm column of data/equipment.csv
 8,report,"Cable pulley numbers that fit him: Pallof press (try 21), seated row (try 4), face pull (try 27)",,open,"When reported, set them in data/exercises.csv"
 9,report,"Whether the 3 Dec body scan was before or after training, and the arm, trunk and leg split if the Checkup shows one",,open,
-10,plan,"The day-by-day lists and bookings for the week of 28 Dec 2026, after the camping trip",2026-12-27,open,"The template was decided on 16 Dec (docs/plan.md). Fourth 4×4 round and graded knee loading start after the break. Check the Sala bookings and the public holidays first"
+10,plan,"The day-by-day lists and bookings for the week of 28 Dec 2026, after the camping trip",2026-12-27,open,The template was decided on 16 Dec (docs/plan.md). Fourth 4×4 round and graded knee loading start after the break. Check the Sala bookings and the public holidays first
 11,report,"From Thu 10 Dec: reps left on the last hip thrust set, the knees during the goblet squats, the Pallof pulley number",,open,
 12,report,Whether the slot end (06:40 or 07:00) is a hard stop at Sala,,open,"Friday as written takes about 70 minutes. If it is hard, the row and the face pull come out"
 13,admin,Sala Christmas pause request. Last booking is Fri 18 Dec,2026-12-12,overdue,Not confirmed as sent. A pause needs a week's notice
@@ -19,5 +19,7 @@ id,type,item,due,status,notes
 18,arrange,Trainer check on one hip thrust set,,open,After the lower-back episode on 3 Dec 2026
 19,plan,"Decide what Wednesday is from the week of 28 Dec: a rest morning (stated 16 Dec), or a Sala class taken in place of an interval day",2026-12-27,done,"Decided 16 Dec 2026: Reformer Flow after a night of 6 hours or more, otherwise sleep. East West ended on 16 Dec 2026. A Chroma class carries a Garmin load of 134 to 236 and treadmill running, so it replaces a 4×4 and waits for the knee filter to come off"
 20,report,"Whether the first two pull-through sets on 17 Dec were really at 15 kg, as Garmin shows, or at 35",,open,"If 35, that was 3×15 and the next weight is 40"
-21,admin,"Edit the Garmin workout ""Thursday - full body"": goblet squat out, single-leg hip thrust 3×12 per leg in, hip thrust at 105, Pallof at 15, pulldown 2×12 at 45, incline press at 32",2026-12-30,done,"Done 17 Dec. All five watch workouts built and sent to the watch; links in NOW.md"
+21,admin,"Edit the Garmin workout ""Thursday - full body"": goblet squat out, single-leg hip thrust 3×12 per leg in, hip thrust at 105, Pallof at 15, pulldown 2×12 at 45, incline press at 32",2026-12-30,done,Done 17 Dec. All five watch workouts built and sent to the watch; links in NOW.md
 22,report,"Whether the fourth set per leg on kickback and abduction was done on 18 Dec (not in the recording), and whether the second row set at 45 kg was a real set",,open,"Garmin shows three sets per leg on both, and a 6-second row set"
+23,report,"For the loaded-descent build-up: what his pack weighs on a normal hunt, when the next trip is, and what low step Sala has (about 10–15 cm)",,open,Sets the top stage and the pace in docs/knee.md
+24,report,"Knee numbers since 16 Dec 2026, the camping descents included",,open,The step-downs and the split squat start only after a week at 0
