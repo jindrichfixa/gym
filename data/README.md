@@ -33,7 +33,7 @@ Read a file by its header first (`head -1`), then filter with `grep` on an `exer
 - **`type`**: `work`, `warmup`, `ramp` (finding a weight), `cooldown`, `test`. Warm-ups and cool-downs do not count in the derived files.
 - **`rir`** is reps left in the tank. Empty so far.
 - **`duration_s`** is seconds, for timed sets: carries, planks, cardio blocks.
-- **`policy`** in `exercises.csv`: `progress` (glute and hip work), `hold` (upper body and carries, never progressed), `stability` (core), `none`.
+- **`policy`** in `exercises.csv`: `progress` (glute and hip work, and upper body and carries since 19 Dec 2026), `hold` (not progressed; no exercise uses it now), `stability` (core), `none`.
 - **`status`**: `active`, `parked` (returns when a stated condition is met), `backup`, `extra`, `test`, `history` (logged once, not in the plan), `unavailable`.
 - A max in `records.csv` is the heaviest weight logged and the most reps done at it. For a `hold` exercise a max above `work_weight_kg` is an overshoot, not a target.
 - `power_w` for 8 Dec 2026 in `intervals.csv` is the session's figure at 15%, not per round.
